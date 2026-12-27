@@ -1,0 +1,1 @@
+{ "cues": { "splash": { "files": ["splash-1.ogg", "splash-2.ogg", "splash-3.ogg"], "gain": 0.81, "bus": "sfx" } } }

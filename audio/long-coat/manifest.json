@@ -2,129 +2,156 @@
   "cues": {
     "honk-a": {
       "files": [
-        "honk-a-1.ogg",
-        "honk-a-2.ogg",
-        "honk-a-3.ogg",
-        "honk-a-4.ogg",
-        "honk-a-5.ogg",
-        "honk-a-6.ogg"
+        "beryl-honk-01.ogg",
+        "beryl-honk-02.ogg",
+        "beryl-honk-03.ogg",
+        "beryl-honk-04.ogg",
+        "beryl-honk-05.ogg",
+        "beryl-honk-06.ogg",
+        "beryl-honk-07.ogg",
+        "beryl-honk-08.ogg",
+        "beryl-honk-09.ogg",
+        "beryl-honk-10.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.5842
     },
     "honk-long-a": {
       "files": [
-        "honk-long-a-1.ogg",
-        "honk-long-a-2.ogg",
-        "honk-long-a-3.ogg"
+        "beryl-honk-long-01.ogg",
+        "beryl-honk-long-02.ogg",
+        "beryl-honk-long-03.ogg",
+        "beryl-honk-long-04.ogg",
+        "beryl-honk-long-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.67
+      "gain": 0.809
     },
     "murmur-a": {
       "files": [
-        "murmur-a-1.ogg",
-        "murmur-a-2.ogg",
-        "murmur-a-3.ogg",
-        "murmur-a-4.ogg"
+        "beryl-murmur-01.ogg",
+        "beryl-murmur-02.ogg",
+        "beryl-murmur-03.ogg",
+        "beryl-murmur-04.ogg",
+        "beryl-murmur-05.ogg",
+        "beryl-murmur-06.ogg",
+        "beryl-murmur-07.ogg",
+        "beryl-murmur-08.ogg"
       ],
       "bus": "voice",
-      "gain": 0.65
+      "gain": 0.5869
     },
     "yelp-a": {
       "files": [
-        "yelp-a-1.ogg",
-        "yelp-a-2.ogg",
-        "yelp-a-3.ogg"
+        "beryl-yelp-01.ogg",
+        "beryl-yelp-02.ogg",
+        "beryl-yelp-03.ogg",
+        "beryl-yelp-04.ogg"
       ],
       "bus": "voice",
-      "gain": 0.67
+      "gain": 0.703
     },
     "effort-a": {
       "files": [
-        "effort-a-1.ogg",
-        "effort-a-2.ogg",
-        "effort-a-3.ogg",
-        "effort-a-4.ogg"
+        "beryl-effort-01.ogg",
+        "beryl-effort-02.ogg",
+        "beryl-effort-03.ogg",
+        "beryl-effort-04.ogg",
+        "beryl-effort-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.59
+      "gain": 0.6094
     },
     "honk-b": {
       "files": [
-        "honk-b-1.ogg",
-        "honk-b-2.ogg",
-        "honk-b-3.ogg",
-        "honk-b-4.ogg",
-        "honk-b-5.ogg",
-        "honk-b-6.ogg"
+        "stan-honk-01.ogg",
+        "stan-honk-02.ogg",
+        "stan-honk-03.ogg",
+        "stan-honk-04.ogg",
+        "stan-honk-05.ogg",
+        "stan-honk-06.ogg",
+        "stan-honk-07.ogg",
+        "stan-honk-08.ogg",
+        "stan-honk-09.ogg",
+        "stan-honk-10.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.6335
     },
     "honk-long-b": {
       "files": [
-        "honk-long-b-1.ogg",
-        "honk-long-b-2.ogg",
-        "honk-long-b-3.ogg"
+        "stan-honk-long-01.ogg",
+        "stan-honk-long-02.ogg",
+        "stan-honk-long-03.ogg",
+        "stan-honk-long-04.ogg",
+        "stan-honk-long-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.67
+      "gain": 0.617
     },
     "murmur-b": {
       "files": [
-        "murmur-b-1.ogg",
-        "murmur-b-2.ogg",
-        "murmur-b-3.ogg",
-        "murmur-b-4.ogg"
+        "stan-murmur-01.ogg",
+        "stan-murmur-02.ogg",
+        "stan-murmur-03.ogg",
+        "stan-murmur-04.ogg",
+        "stan-murmur-05.ogg",
+        "stan-murmur-06.ogg",
+        "stan-murmur-07.ogg",
+        "stan-murmur-08.ogg"
       ],
       "bus": "voice",
-      "gain": 0.65
+      "gain": 0.6589
     },
     "yelp-b": {
       "files": [
-        "yelp-b-1.ogg",
-        "yelp-b-2.ogg",
-        "yelp-b-3.ogg"
+        "stan-yelp-01.ogg",
+        "stan-yelp-02.ogg",
+        "stan-yelp-03.ogg",
+        "stan-yelp-04.ogg"
       ],
       "bus": "voice",
-      "gain": 0.67
+      "gain": 0.6762
     },
     "effort-b": {
       "files": [
-        "effort-b-1.ogg",
-        "effort-b-2.ogg",
-        "effort-b-3.ogg",
-        "effort-b-4.ogg"
+        "stan-effort-01.ogg",
+        "stan-effort-02.ogg",
+        "stan-effort-03.ogg",
+        "stan-effort-04.ogg",
+        "stan-effort-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.59
+      "gain": 0.5405
     },
     "hiss": {
       "files": [
-        "hiss-1.ogg",
-        "hiss-2.ogg",
-        "hiss-3.ogg"
+        "greylag-hiss-01.ogg",
+        "greylag-hiss-02.ogg",
+        "greylag-hiss-03.ogg",
+        "greylag-hiss-04.ogg"
       ],
       "bus": "voice",
-      "gain": 0.62
+      "gain": 0.6913
     },
     "duet": {
       "files": [
-        "duet-1.ogg",
-        "duet-2.ogg",
-        "duet-3.ogg"
+        "greylag-duet-01.ogg",
+        "greylag-duet-02.ogg",
+        "greylag-duet-03.ogg",
+        "greylag-duet-04.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 0.7187
     },
     "duet-perfect": {
       "files": [
-        "duet-perfect-1.ogg",
-        "duet-perfect-2.ogg"
+        "greylag-duet-perfect-01.ogg",
+        "greylag-duet-perfect-02.ogg",
+        "greylag-duet-perfect-03.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 0.8229
     },
     "whistle-up-short": {
       "files": [
@@ -136,11 +163,11 @@
     },
     "answer-up-short": {
       "files": [
-        "answer-up-short-1.ogg",
-        "answer-up-short-2.ogg"
+        "greylag-answer-up-short-01.ogg",
+        "greylag-answer-up-short-02.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 0.8036
     },
     "whistle-up-long": {
       "files": [
@@ -152,11 +179,11 @@
     },
     "answer-up-long": {
       "files": [
-        "answer-up-long-1.ogg",
-        "answer-up-long-2.ogg"
+        "greylag-answer-up-long-01.ogg",
+        "greylag-answer-up-long-02.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 1.0
     },
     "whistle-down-short": {
       "files": [
@@ -168,11 +195,11 @@
     },
     "answer-down-short": {
       "files": [
-        "answer-down-short-1.ogg",
-        "answer-down-short-2.ogg"
+        "greylag-answer-down-short-01.ogg",
+        "greylag-answer-down-short-02.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 0.7805
     },
     "whistle-down-long": {
       "files": [
@@ -184,11 +211,11 @@
     },
     "answer-down-long": {
       "files": [
-        "answer-down-long-1.ogg",
-        "answer-down-long-2.ogg"
+        "greylag-answer-down-long-01.ogg",
+        "greylag-answer-down-long-02.ogg"
       ],
       "bus": "voice",
-      "gain": 0.71
+      "gain": 0.9927
     },
     "quack": {
       "files": [
@@ -1032,68 +1059,68 @@
     },
     "dot": {
       "files": [
-        "dot-1.ogg",
-        "dot-2.ogg",
-        "dot-3.ogg",
-        "dot-4.ogg",
-        "dot-5.ogg"
+        "greylag-dot-01.ogg",
+        "greylag-dot-02.ogg",
+        "greylag-dot-03.ogg",
+        "greylag-dot-04.ogg",
+        "greylag-dot-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.68
+      "gain": 0.7078
     },
     "goose-young": {
       "files": [
-        "goose-young-1.ogg",
-        "goose-young-2.ogg",
-        "goose-young-3.ogg",
-        "goose-young-4.ogg"
+        "greylag-goose-young-01.ogg",
+        "greylag-goose-young-02.ogg",
+        "greylag-goose-young-03.ogg",
+        "greylag-goose-young-04.ogg"
       ],
       "bus": "voice",
-      "gain": 0.62
+      "gain": 0.7184
     },
     "flock-land": {
       "files": [
-        "flock-land-1.ogg",
-        "flock-land-2.ogg"
+        "greylag-flock-land-01.ogg",
+        "greylag-flock-land-02.ogg"
       ],
       "bus": "sfx",
       "gain": 0.73
     },
     "flock-cheer": {
       "files": [
-        "flock-cheer-1.ogg",
-        "flock-cheer-2.ogg"
+        "greylag-flock-cheer-01.ogg",
+        "greylag-flock-cheer-02.ogg"
       ],
       "bus": "voice",
       "gain": 0.69
     },
     "flock-hush": {
       "files": [
-        "flock-hush-1.ogg"
+        "greylag-flock-hush-01.ogg"
       ],
       "bus": "voice",
       "gain": 0.68
     },
     "flock-far": {
       "files": [
-        "flock-far.ogg"
+        "greylag-flock-far-01.ogg"
       ],
       "bus": "ambience",
       "gain": 0.6,
       "loop": [
         3.1,
-        14.5
+        48.1
       ]
     },
     "flock-chat": {
       "files": [
-        "flock-chat-1.ogg"
+        "greylag-flock-chat-01.ogg"
       ],
       "bus": "ambience",
       "gain": 0.57,
       "loop": [
         0.12,
-        16.92
+        48.12
       ]
     },
     "water-lap": {
@@ -1150,6 +1177,341 @@
         0.12,
         14.42
       ]
+    },
+    "talk-a": {
+      "bus": "voice",
+      "gain": 0.64,
+      "files": [
+        "beryl-talk-01.ogg",
+        "beryl-talk-02.ogg",
+        "beryl-talk-03.ogg",
+        "beryl-talk-04.ogg",
+        "beryl-talk-05.ogg",
+        "beryl-talk-06.ogg",
+        "beryl-talk-07.ogg",
+        "beryl-talk-08.ogg",
+        "beryl-talk-09.ogg",
+        "beryl-talk-10.ogg",
+        "beryl-talk-11.ogg",
+        "beryl-talk-12.ogg",
+        "beryl-talk-13.ogg",
+        "beryl-talk-14.ogg",
+        "beryl-talk-15.ogg",
+        "beryl-talk-16.ogg",
+        "beryl-talk-17.ogg",
+        "beryl-talk-18.ogg",
+        "beryl-talk-19.ogg",
+        "beryl-talk-20.ogg",
+        "beryl-talk-21.ogg",
+        "beryl-talk-22.ogg",
+        "beryl-talk-23.ogg",
+        "beryl-talk-24.ogg"
+      ]
+    },
+    "talk-b": {
+      "bus": "voice",
+      "gain": 0.64,
+      "files": [
+        "stan-talk-01.ogg",
+        "stan-talk-02.ogg",
+        "stan-talk-03.ogg",
+        "stan-talk-04.ogg",
+        "stan-talk-05.ogg",
+        "stan-talk-06.ogg",
+        "stan-talk-07.ogg",
+        "stan-talk-08.ogg",
+        "stan-talk-09.ogg",
+        "stan-talk-10.ogg",
+        "stan-talk-11.ogg",
+        "stan-talk-12.ogg",
+        "stan-talk-13.ogg",
+        "stan-talk-14.ogg",
+        "stan-talk-15.ogg",
+        "stan-talk-16.ogg",
+        "stan-talk-17.ogg",
+        "stan-talk-18.ogg",
+        "stan-talk-19.ogg",
+        "stan-talk-20.ogg",
+        "stan-talk-21.ogg",
+        "stan-talk-22.ogg",
+        "stan-talk-23.ogg",
+        "stan-talk-24.ogg"
+      ]
+    },
+    "alarm-a": {
+      "bus": "voice",
+      "gain": 0.68,
+      "files": [
+        "beryl-alarm-01.ogg",
+        "beryl-alarm-02.ogg",
+        "beryl-alarm-03.ogg"
+      ]
+    },
+    "call-a": {
+      "bus": "voice",
+      "gain": 0.7,
+      "files": [
+        "beryl-call-01.ogg",
+        "beryl-call-02.ogg",
+        "beryl-call-03.ogg",
+        "beryl-call-04.ogg"
+      ]
+    },
+    "greet-a": {
+      "bus": "voice",
+      "gain": 0.63,
+      "files": [
+        "beryl-greet-01.ogg",
+        "beryl-greet-02.ogg",
+        "beryl-greet-03.ogg"
+      ]
+    },
+    "alarm-b": {
+      "bus": "voice",
+      "gain": 0.68,
+      "files": [
+        "stan-alarm-01.ogg",
+        "stan-alarm-02.ogg",
+        "stan-alarm-03.ogg"
+      ]
+    },
+    "call-b": {
+      "bus": "voice",
+      "gain": 0.7,
+      "files": [
+        "stan-call-01.ogg",
+        "stan-call-02.ogg",
+        "stan-call-03.ogg",
+        "stan-call-04.ogg"
+      ]
+    },
+    "greet-b": {
+      "bus": "voice",
+      "gain": 0.63,
+      "files": [
+        "stan-greet-01.ogg",
+        "stan-greet-02.ogg",
+        "stan-greet-03.ogg"
+      ]
+    },
+    "greet": {
+      "bus": "voice",
+      "gain": 0.64,
+      "files": [
+        "greylag-greet-01.ogg",
+        "greylag-greet-02.ogg",
+        "greylag-greet-03.ogg"
+      ]
+    },
+    "stove": {
+      "files": [
+        "stove.ogg"
+      ],
+      "gain": 0.44,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        25.72
+      ]
+    },
+    "side-off": {
+      "files": [
+        "side-off-01.ogg"
+      ],
+      "gain": 0.73,
+      "bus": "sfx"
+    },
+    "side-on": {
+      "files": [
+        "side-on-01.ogg"
+      ],
+      "gain": 0.72,
+      "bus": "sfx"
+    },
+    "lamp-take": {
+      "files": [
+        "lamp-take-01.ogg",
+        "lamp-take-02.ogg"
+      ],
+      "gain": 0.71,
+      "bus": "sfx"
+    },
+    "lamp-swing": {
+      "files": [
+        "lamp-swing-01.ogg",
+        "lamp-swing-02.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "sfx"
+    },
+    "lamp-move": {
+      "files": [
+        "lamp-move-01.ogg",
+        "lamp-move-02.ogg",
+        "lamp-move-03.ogg",
+        "lamp-move-04.ogg"
+      ],
+      "gain": 0.6,
+      "bus": "sfx"
+    },
+    "bed-spring": {
+      "files": [
+        "bed-spring-01.ogg",
+        "bed-spring-02.ogg",
+        "bed-spring-03.ogg",
+        "bed-spring-04.ogg",
+        "bed-spring-05.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "bump": {
+      "files": [
+        "bump-01.ogg",
+        "bump-02.ogg",
+        "bump-03.ogg"
+      ],
+      "gain": 0.79,
+      "bus": "sfx"
+    },
+    "pencil-drop": {
+      "files": [
+        "pencil-drop-01.ogg",
+        "pencil-drop-02.ogg",
+        "pencil-drop-03.ogg"
+      ],
+      "gain": 0.78,
+      "bus": "sfx"
+    },
+    "stove-hot": {
+      "files": [
+        "stove-hot-01.ogg",
+        "stove-hot-02.ogg"
+      ],
+      "gain": 0.69,
+      "bus": "sfx"
+    },
+    "wool-up": {
+      "files": [
+        "wool-up-01.ogg",
+        "wool-up-02.ogg",
+        "wool-up-03.ogg"
+      ],
+      "gain": 0.74,
+      "bus": "sfx"
+    },
+    "wool-down": {
+      "files": [
+        "wool-down-01.ogg",
+        "wool-down-02.ogg",
+        "wool-down-03.ogg"
+      ],
+      "gain": 0.76,
+      "bus": "sfx"
+    },
+    "budge": {
+      "files": [
+        "budge-01.ogg",
+        "budge-02.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "slippers": {
+      "files": [
+        "slippers-01.ogg",
+        "slippers-02.ogg",
+        "slippers-03.ogg",
+        "slippers-04.ogg",
+        "slippers-05.ogg",
+        "slippers-06.ogg"
+      ],
+      "gain": 0.46,
+      "bus": "sfx"
+    },
+    "talk-duck": {
+      "files": [
+        "talk-duck-01.ogg",
+        "talk-duck-02.ogg",
+        "talk-duck-03.ogg",
+        "talk-duck-04.ogg",
+        "talk-duck-05.ogg",
+        "talk-duck-06.ogg",
+        "talk-duck-07.ogg",
+        "talk-duck-08.ogg",
+        "talk-duck-09.ogg",
+        "talk-duck-10.ogg",
+        "talk-duck-11.ogg",
+        "talk-duck-12.ogg",
+        "talk-duck-13.ogg",
+        "talk-duck-14.ogg",
+        "talk-duck-15.ogg",
+        "talk-duck-16.ogg",
+        "talk-duck-17.ogg",
+        "talk-duck-18.ogg",
+        "talk-duck-19.ogg",
+        "talk-duck-20.ogg",
+        "talk-duck-21.ogg",
+        "talk-duck-22.ogg",
+        "talk-duck-23.ogg",
+        "talk-duck-24.ogg"
+      ],
+      "gain": 0.64,
+      "bus": "voice"
+    },
+    "quack-bliss": {
+      "files": [
+        "quack-bliss-01.ogg",
+        "quack-bliss-02.ogg",
+        "quack-bliss-03.ogg"
+      ],
+      "gain": 0.72,
+      "bus": "voice"
+    },
+    "quack-tickle": {
+      "files": [
+        "quack-tickle-01.ogg",
+        "quack-tickle-02.ogg",
+        "quack-tickle-03.ogg"
+      ],
+      "gain": 0.73,
+      "bus": "voice"
+    },
+    "snuffle-a": {
+      "files": [
+        "snuffle-a-01.ogg",
+        "snuffle-a-02.ogg",
+        "snuffle-a-03.ogg"
+      ],
+      "gain": 0.47,
+      "bus": "voice"
+    },
+    "snuffle-b": {
+      "files": [
+        "snuffle-b-01.ogg",
+        "snuffle-b-02.ogg",
+        "snuffle-b-03.ogg"
+      ],
+      "gain": 0.47,
+      "bus": "voice"
+    },
+    "splash": {
+      "files": [
+        "splash-1.ogg",
+        "splash-2.ogg",
+        "splash-3.ogg"
+      ],
+      "gain": 0.81,
+      "bus": "sfx"
+    },
+    "newspaper": {
+      "files": [
+        "newspaper-1.ogg",
+        "newspaper-2.ogg",
+        "newspaper-3.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.7
     }
   },
   "music": {
@@ -1322,6 +1684,23 @@
       "files": [
         "lamp.ogg"
       ]
+    },
+    "asleep": {
+      "files": [
+        "asleep.ogg"
+      ],
+      "gain": 0.335,
+      "loop": [
+        0.12,
+        19.32
+      ]
+    },
+    "asleep-two": {
+      "files": [
+        "asleep-two.ogg"
+      ],
+      "gain": 0.44,
+      "end": 22.0
     }
   }
 }

@@ -1,6 +1,6 @@
 # The Long Coat Job · sound credits
 
-Original music, arrangement, character edits and foley for The Long Coat Job. All source recordings below are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Recordings were excerpted, filtered, retimed, repitched and layered.
+Original music, arrangement, character edits and foley for The Long Coat Job. Except for the greylag session, the source recordings below are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Recordings were excerpted, filtered, retimed, repitched and layered.
 
 ## Players
 
@@ -26,13 +26,11 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [Short Swooshes.wav](https://freesound.org/people/CapsLok/sounds/181263/) | CapsLok | CC0 | `hat-tip`, `launch`, `pram-jump`, `release`, `swing` |
 | [ripping cloth.wav](https://freesound.org/people/cognito%20perceptu/sounds/266190/) | cognito perceptu | CC0 | `basket-drag`, `cloth-grab`, `rope` |
 | [S29-32 Goose wing flaps indoors; or indoor fight.wav](https://freesound.org/people/craigsmith/sounds/675961/) | craigsmith | CC0 | `flap`, `flap-big`, `shake` |
-| [goose calling.WAV](https://freesound.org/people/cupido-1/sounds/519646/) | cupido-1 | CC0 | `duet`, `duet-perfect`, `effort-b`, `honk-b`, `honk-long-b`, `murmur-a`, `murmur-b` |
 | [Countryside 01](https://freesound.org/people/cvp1965/sounds/171650/) | cvp1965 | CC0 | `village` |
 | [Freewheel clicks.wav](https://freesound.org/people/donkpow/sounds/156996/) | donkpow | CC0 | `pram` |
 | [single quack from a duck](https://freesound.org/people/DrMaysta/sounds/418509/) | DrMaysta | CC0 | `quack`, `quack-long` |
 | [Old Church Bell.wav](https://freesound.org/people/dsp9000/sounds/76405/) | dsp9000 | CC0 | `bell` |
 | [Various  Squeaks](https://freesound.org/people/edhutschek/sounds/215637/) | edhutschek | CC0 | `pram-jump`, `pram-squeak` |
-| [Goose Trumpet (loud honk) - Best Capture](https://freesound.org/people/el_boss/sounds/740197/) | el_boss | CC0 | `duet`, `duet-perfect`, `honk-a`, `yelp-a` |
 | [Hiking Boot Footsteps on Grass](https://freesound.org/people/Fission9/sounds/521587/) | Fission9 | CC0 | `step-grass` |
 | [Women gasping.wav](https://freesound.org/people/FloydP/sounds/346213/) | FloydP | CC0 | `lady-gasp` |
 | [Baby Language - Huh?.wav](https://freesound.org/people/FunWithSound/sounds/416688/) | FunWithSound | CC0 | `lady-question` |
@@ -40,13 +38,11 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [brush_hit_small.aif](https://freesound.org/people/Heigh-hoo/sounds/20296/) | Heigh-hoo | CC0 | `gander`, `getaway`, `sneak`, `title` |
 | [emptycanrattle.wav](https://freesound.org/people/ipears1/sounds/118073/) | ipears1 | CC0 | `crash-stall`, `fall-bucket` |
 | [fullcanrattle.wav](https://freesound.org/people/ipears1/sounds/118075/) | ipears1 | CC0 | `pram-land` |
-| [goose honk](https://freesound.org/people/jahjahjahjah/sounds/805297/) | jahjahjahjah | CC0 | `duet`, `effort-a`, `honk-a`, `honk-long-a` |
 | [Duck - Chatter 1 - 96kHz.wav](https://freesound.org/people/JarredGibb/sounds/233103/) | JarredGibb | CC0 | `quack`, `quack-long` |
 | [Duck - Chasing eachother 2 - 96kHz.wav](https://freesound.org/people/JarredGibb/sounds/233135/) | JarredGibb | CC0 | `quack`, `quack-long` |
 | [wood_toy_wheel.aif](https://freesound.org/people/joseph.larralde/sounds/352423/) | joseph.larralde | CC0 | `basket-catch`, `basket-drag`, `hat-on`, `revolving-door`, `ui-join`, `wobble` |
 | [Spring loaded release](https://freesound.org/people/KieranKeegan/sounds/418229/) | KieranKeegan | CC0 | `hook`, `launch`, `pram-jump`, `pram-land` |
 | [Footsteps_Stone_2.wav](https://freesound.org/people/KieranKeegan/sounds/422756/) | KieranKeegan | CC0 | `step-cobble` |
-| [Canada Geese Honks](https://freesound.org/people/Kinoton/sounds/423346/) | Kinoton | CC0 | `effort-a`, `honk-a`, `yelp-a`, `yelp-b` |
 | [truck or cart pass heavy rattle metal wood stuff Gaza 2016.wav](https://freesound.org/people/kyles/sounds/406883/) | kyles | CC0 | `pram` |
 | [bark yelp dog small int.flac](https://freesound.org/people/kyles/sounds/452180/) | kyles | CC0 | `dog-yap` |
 | [Egg-Timer_Spring_Wind-up.wav](https://freesound.org/people/LamaMakesMusic/sounds/403518/) | LamaMakesMusic | CC0 | `film-stop` |
@@ -70,7 +66,6 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [Wood Creak Single V10](https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/) | Rudmer_Rotteveel | CC0 | `fall-over`, `plank`, `rope`, `uh-oh`, `wobble` |
 | [opening door.wav](https://freesound.org/people/Ryujin95/sounds/394893/) | Ryujin95 | CC0 | `revolving-door` |
 | [uh oh](https://freesound.org/people/SamsterBirdies/sounds/398979/) | SamsterBirdies | CC0 | `constable-hm`, `constable-oi` |
-| [Goose 1.wav](https://freesound.org/people/sarena6487528/sounds/474945/) | sarena6487528 | CC0 | `duet`, `duet-perfect`, `effort-a`, `effort-b`, `honk-a`, `honk-b`, `honk-long-a`, `honk-long-b`, `murmur-a`, `murmur-b`, `yelp-a`, `yelp-b` |
 | [Slotted Spoon whoosh.wav](https://freesound.org/people/saturdaysoundguy/sounds/391446/) | saturdaysoundguy | CC0 | `swing` |
 | [Opening the lock with keys](https://freesound.org/people/seenms/sounds/422262/) | seenms | CC0 | `cage`, `key` |
 | [Human_Male_Laughing_1.wav](https://freesound.org/people/SilentStrikeZ/sounds/389640/) | SilentStrikeZ | CC0 | `constable-pleased` |
@@ -80,11 +75,8 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [Male grunt.MP3](https://freesound.org/people/SoundsForHim/sounds/399626/) | SoundsForHim | CC0 | `constable-hm`, `constable-pleased`, `vicar` |
 | [ducks1.wav (source of DrMaysta’s excerpt)](https://freesound.org/people/squashy555/sounds/244329/) | squashy555 | CC0 | `quack`, `quack-long` |
 | [Small_Glass_Bottle_Wood_Floor.wav](https://freesound.org/people/tcrocker68/sounds/235602/) | tcrocker68 | CC0 | `fall-bottle` |
-| [Waterfowl - Brown Chinese Goose; Female Honk, Close Perspective](https://freesound.org/people/TheKingOfGeeks360/sounds/829858/) | TheKingOfGeeks360 | CC0 | `duet`, `duet-perfect`, `effort-a`, `honk-a`, `yelp-a` |
-| [Waterfowl - Chinese Goose; Gander, Single](https://freesound.org/people/TheKingOfGeeks360/sounds/844571/) | TheKingOfGeeks360 | CC0 | `answer-down-long`, `answer-down-short`, `answer-up-long`, `answer-up-short`, `duet-perfect`, `honk-long-a` |
 | [lewes Rattling carts roll by.aiff](https://freesound.org/people/victormalloy/sounds/113524/) | victormalloy | CC0 | `pram` |
 | [Blackbird in Spring](https://freesound.org/people/waxsocks/sounds/397061/) | waxsocks | CC0 | `village` |
-| [Hissing Sound.wav](https://freesound.org/people/Yin_Yang_Jake007/sounds/406089/) | Yin_Yang_Jake007 | CC0 | `hiss` |
 
 ## Additional session
 
@@ -103,10 +95,8 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [Wing Flap (Flag Flapping) 2a](https://freesound.org/people/ani_music/sounds/244978/) | ani_music | CC0 | `deckchair` |
 | [pentax me - film wind 03.wav](https://freesound.org/people/Anthousai/sounds/337178/) | Anthousai | CC0 | `door-bell`, `notice`, `shutter` |
 | [Matches Light Up.wav](https://freesound.org/people/CapsLok/sounds/181919/) | CapsLok | CC0 | `flash` |
-| [Baby Goose](https://freesound.org/people/ChunaawChika09/sounds/581153/) | ChunaawChika09 | CC0 | `flock-hush`, `goose-young` |
 | [ripping cloth.wav](https://freesound.org/people/cognito%20perceptu/sounds/266190/) | cognito perceptu | CC0 | `blanket` |
 | [S29-32 Goose wing flaps indoors; or indoor fight.wav](https://freesound.org/people/craigsmith/sounds/675961/) | craigsmith | CC0 | `flock-hush`, `flock-land` |
-| [goose calling.WAV](https://freesound.org/people/cupido-1/sounds/519646/) | cupido-1 | CC0 | `dot`, `flock-chat`, `flock-far` |
 | [sizzle2-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405755/) | davidh4976 | CC0 | `flash` |
 | [Old Vienna Accordion - C](https://freesound.org/people/DrMarcula/sounds/178092/) | DrMarcula | CC0 | `party` |
 | [Hmmmm! (Male)](https://freesound.org/people/GotSka81/sounds/275808/) | GotSka81 | CC0 | `sid-hm`, `sid-no` |
@@ -117,12 +107,10 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [News Paper, open, fold, crinkle](https://freesound.org/people/JohnsonBrandEditing/sounds/173935/) | JohnsonBrandEditing | CC0 | `notice`, `print` |
 | [wood_toy_wheel.aif](https://freesound.org/people/joseph.larralde/sounds/352423/) | joseph.larralde | CC0 | `seesaw` |
 | [Spring loaded release](https://freesound.org/people/KieranKeegan/sounds/418229/) | KieranKeegan | CC0 | `flash` |
-| [Canada Geese Honks](https://freesound.org/people/Kinoton/sounds/423346/) | Kinoton | CC0 | `dot`, `flock-chat`, `flock-cheer`, `flock-far`, `flock-hush`, `flock-land` |
 | [Quiet winter woods wind Dec 18 2024](https://freesound.org/people/kvgarlic/sounds/781681/) | kvgarlic | CC0 | `morning-fog`, `wind-hill` |
 | [truck or cart pass heavy rattle metal wood stuff Gaza 2016.wav](https://freesound.org/people/kyles/sounds/406883/) | kyles | CC0 | `lorry-pass` |
 | [Old Style Door Bell.flac](https://freesound.org/people/laft2k/sounds/397621/) | laft2k | CC0 | `door-bell` |
 | [Glass_Bottle_Fall_Roll.wav](https://freesound.org/people/LamaMakesMusic/sounds/403578/) | LamaMakesMusic | CC0 | `cup-break` |
-| [Birds (Geese) Flapping into Pond.wav](https://freesound.org/people/lolamadeus/sounds/179340/) | lolamadeus | CC0 | `flock-land` |
 | [Water Bucket Hit FF206.aif](https://freesound.org/people/martinimeniscus/sounds/199453/) | martinimeniscus | CC0 | `belly`, `bucket-on`, `party` |
 | [Teapot Lid Large 170428_1477.wav](https://freesound.org/people/megashroom/sounds/390340/) | megashroom | CC0 | `cup-break`, `dot-stick`, `flash`, `tea-cup` |
 | [Pouring water from the kettle](https://freesound.org/people/Moonlight%20Dancer/sounds/213737/) | Moonlight Dancer | CC0 | `tea-pour` |
@@ -138,7 +126,6 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [Wood Creak Single V10](https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/) | Rudmer_Rotteveel | CC0 | `deckchair`, `jetty`, `seesaw` |
 | [opening door.wav](https://freesound.org/people/Ryujin95/sounds/394893/) | Ryujin95 | CC0 | `hatch-open`, `hatch-shut` |
 | [uh oh](https://freesound.org/people/SamsterBirdies/sounds/398979/) | SamsterBirdies | CC0 | `sid-no` |
-| [Goose 1.wav](https://freesound.org/people/sarena6487528/sounds/474945/) | sarena6487528 | CC0 | `dot`, `flock-chat`, `flock-cheer`, `flock-far` |
 | [Opening the lock with keys](https://freesound.org/people/seenms/sounds/422262/) | seenms | CC0 | `hatch-open` |
 | [camera shutter slow.wav](https://freesound.org/people/semccab/sounds/154379/) | semccab | CC0 | `shutter` |
 | [Tea kettle boiling whistling.wav](https://freesound.org/people/sethlind/sounds/265017/) | sethlind | CC0 | `kettle` |
@@ -149,3 +136,77 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [Tea Cups Clinking_medium.wav](https://freesound.org/people/tlcolbe/sounds/406717/) | tlcolbe | CC0 | `cup-break`, `tea-cup` |
 | [200906 Water waves lapping, lake, gentle, close, PEC 9am](https://freesound.org/people/TRP/sounds/568819/) | TRP | CC0 | `morning-fog`, `water-lap` |
 | [Water splash 10 shots](https://freesound.org/people/vibe_crc/sounds/50623/) | vibe_crc | CC0 | `print`, `puddle` |
+
+## Greylag session
+
+Field recordings were cut, filtered, gently retimed and layered. The two dialogue voices each follow a single foreground calling sequence. Individual identities are inferred. The farm flock in northern Germany is consistent with greylag in both BirdNET classification and call structure. Its recordist did not identify the breed. Only its breaths are used.
+
+The bell, wingbeats and water retain the Freesound credits above. The following recordings are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) or [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) as marked.
+
+| Recording | Recordist | Licence | Cues |
+| --- | --- | --- | --- |
+| [Greylag · iNaturalist 1828543](https://www.inaturalist.org/sounds/1828543) | (c) aga_l_ | CC BY 4.0 | `flock-far` |
+| [Greylag · iNaturalist 1367700](https://www.inaturalist.org/sounds/1367700) | (c) Mike Kerry | CC BY 4.0 | `dot` |
+| [Greylag · iNaturalist 375127](https://www.inaturalist.org/sounds/375127) | (c) Markus Krieger | CC BY 4.0 | `flock-chat` |
+| [Greylag · iNaturalist 352040](https://www.inaturalist.org/sounds/352040) | (c) Christoph Moning | CC BY 4.0 | `alarm-a`, `answer-down-long`, `answer-down-short`, `answer-up-long`, `answer-up-short`, `duet-perfect`, `effort-a`, `flock-cheer`, `flock-far`, `greet`, `greet-a`, `honk-a`, `honk-long-a` |
+| [Greylag · iNaturalist 334846](https://www.inaturalist.org/sounds/334846) | (c) Christoph Moning | CC BY 4.0 | `flock-chat`, `flock-far`, `flock-hush` |
+| [Greylag · iNaturalist 332626](https://www.inaturalist.org/sounds/332626) | (c) Christoph Moning | CC BY 4.0 | `flock-chat`, `flock-cheer`, `flock-far`, `flock-land` |
+| [Greylag · iNaturalist 219543](https://www.inaturalist.org/sounds/219543) | (c) Christoph Moning | CC BY 4.0 | `call-b`, `duet`, `effort-b`, `flock-chat`, `flock-cheer`, `greet`, `greet-b`, `honk-b`, `honk-long-b`, `yelp-b` |
+| [Greylag · iNaturalist 213622](https://www.inaturalist.org/sounds/213622) | (c) Christoph Moning | CC BY 4.0 | `call-a`, `duet`, `duet-perfect`, `effort-a`, `flock-cheer`, `honk-a`, `honk-long-a` |
+| [Greylag · iNaturalist 213253](https://www.inaturalist.org/sounds/213253) | (c) Christoph Moning | CC BY 4.0 | `alarm-a`, `effort-a`, `greet`, `greet-a`, `yelp-a` |
+| [Greylag · iNaturalist 213254](https://www.inaturalist.org/sounds/213254) | (c) Christoph Moning | CC BY 4.0 | `alarm-a`, `call-a`, `dot`, `flock-cheer`, `honk-a`, `honk-long-a` |
+| [Greylag · iNaturalist 204297](https://www.inaturalist.org/sounds/204297) | (c) Christoph Moning | CC BY 4.0 | `answer-down-long`, `answer-down-short`, `answer-up-long`, `answer-up-short`, `call-a`, `duet-perfect`, `flock-cheer`, `flock-far`, `greet`, `greet-a`, `honk-a`, `honk-long-a` |
+| [Greylag · iNaturalist 190303](https://www.inaturalist.org/sounds/190303) | (c) Christoph Moning | CC BY 4.0 | `call-a`, `duet`, `duet-perfect`, `effort-a`, `flock-cheer`, `greet`, `greet-a`, `honk-a`, `honk-long-a`, `yelp-a` |
+| [Greylag · iNaturalist 182384](https://www.inaturalist.org/sounds/182384) | (c) Christoph Moning | CC BY 4.0 | `flock-chat`, `greet`, `greet-b`, `murmur-b`, `talk-b` |
+| [Greylag · iNaturalist 163118](https://www.inaturalist.org/sounds/163118) | (c) Christoph Moning | CC BY 4.0 | `call-a`, `dot`, `duet`, `duet-perfect`, `flock-cheer`, `honk-a`, `yelp-a` |
+| [Greylag · iNaturalist 163119](https://www.inaturalist.org/sounds/163119) | (c) Christoph Moning | CC BY 4.0 | `flock-chat`, `greet`, `greet-a`, `murmur-a`, `talk-a` |
+| [Greylag · iNaturalist 162604](https://www.inaturalist.org/sounds/162604) | (c) Christoph Moning | CC BY 4.0 | `call-b`, `duet`, `duet-perfect`, `flock-cheer`, `greet`, `greet-b`, `honk-b`, `honk-long-b`, `yelp-b` |
+| [Greylag · iNaturalist 162605](https://www.inaturalist.org/sounds/162605) | (c) Christoph Moning | CC BY 4.0 | `alarm-b`, `call-b`, `duet-perfect`, `greet`, `greet-b`, `honk-long-b`, `yelp-b` |
+| [Greylag · iNaturalist 162537](https://www.inaturalist.org/sounds/162537) | (c) Christoph Moning | CC BY 4.0 | `call-b`, `duet`, `duet-perfect`, `flock-cheer`, `greet`, `greet-b`, `honk-b`, `honk-long-b`, `yelp-b` |
+| [Greylag · iNaturalist 162538](https://www.inaturalist.org/sounds/162538) | (c) Christoph Moning | CC BY 4.0 | `effort-b`, `greet`, `greet-b` |
+| [Greylag · XC1003230](https://xeno-canto.org/1003230) | Christian Kahle | CC0 | `flock-land` |
+| [Greylag · XC1098797](https://xeno-canto.org/1098797) | Christian Kahle | CC0 | `alarm-b` |
+| [Geese multiple angry shouting hissing close.wav](https://freesound.org/people/breiti/sounds/411760/) | breiti | CC0 | `hiss` |
+| [Greylag · XC815478](https://xeno-canto.org/815478) | Sonothèque ADVL | CC0 | `flock-far` |
+| [Greylag · XC823656](https://xeno-canto.org/823656) | Sonothèque ADVL / Sébastien Provost | CC0 | `flock-hush`, `goose-young` |
+
+## Chamber session
+
+Original score for the CC0 VSCO 2 Community Edition bassoon and clarinet credited above, in `asleep` and `asleep-two`. Additional edits from the studio library include excerpts, filtering, speed changes, layers and convolution. The gabble is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All other recordings below are [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+| Recording | Recordist | Licence | Cues |
+| --- | --- | --- | --- |
+| [Screen Door Spring 4.wav](https://freesound.org/people/ingudios/sounds/119482/) | ingudios | CC0 | `bed-spring`, `budge` |
+| [Wood impact 1.wav](https://freesound.org/people/Adam_N/sounds/164587/) | Adam_N | CC0 | `bump`, `lamp-take`, `pencil-drop`, `side-off`, `side-on` |
+| [Short Swooshes.wav](https://freesound.org/people/CapsLok/sounds/181263/) | CapsLok | CC0 | `side-off`, `side-on` |
+| [Duck - Chatter 1 - 96kHz.wav](https://freesound.org/people/JarredGibb/sounds/233103/) | JarredGibb | CC0 | `quack-bliss`, `quack-tickle`, `talk-duck` |
+| [Duck - Chasing eachother 2 - 96kHz.wav](https://freesound.org/people/JarredGibb/sounds/233135/) | JarredGibb | CC0 | `quack-tickle`, `talk-duck` |
+| [Bonfire Flames](https://freesound.org/people/Electroviolence/sounds/234548/) | Electroviolence | CC0 | `stove` |
+| [Fireplace.wav](https://freesound.org/people/mffm/sounds/236285/) | mffm | CC0 | `stove` |
+| [Wing Flap (Flag Flapping) 4a](https://freesound.org/people/ani_music/sounds/244976/) | ani_music | CC0 | `wool-up` |
+| [Wing Flap (Flag Flapping) 3a](https://freesound.org/people/ani_music/sounds/244977/) | ani_music | CC0 | `wool-down`, `wool-up` |
+| [Wing Flap (Flag Flapping) 2a](https://freesound.org/people/ani_music/sounds/244978/) | ani_music | CC0 | `wool-down` |
+| [Wing Flap (Flag Flapping) 1a](https://freesound.org/people/ani_music/sounds/244979/) | ani_music | CC0 | `wool-down`, `wool-up` |
+| [Writing pencil.wav](https://freesound.org/people/hawkdad73/sounds/270346/) | hawkdad73 | CC0 | `pencil-drop` |
+| [Fabric Flap.wav](https://freesound.org/people/akennedybrewer/sounds/389170/) | akennedybrewer | CC0 | `wool-up` |
+| [thump- cloth](https://freesound.org/people/morganveilleux/sounds/389999/) | morganveilleux | CC0 | `bed-spring`, `budge`, `bump`, `side-on`, `wool-down` |
+| [Keys jingling](https://freesound.org/people/Lightnessko/sounds/390324/) | Lightnessko | CC0 | `lamp-move`, `lamp-swing`, `lamp-take` |
+| [Teapot Lid Large 170428_1477.wav](https://freesound.org/people/megashroom/sounds/390340/) | megashroom | CC0 | `lamp-move`, `lamp-swing`, `lamp-take`, `stove`, `stove-hot` |
+| [Impulsional Response from 3r floor hall Pompeu Fabra University](https://freesound.org/people/Hal9000/sounds/393914/) | Hal9000 | CC0 | `asleep`, `asleep-two` |
+| [sizzle2-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405755/) | davidh4976 | CC0 | `stove-hot` |
+| [Man Breathing](https://freesound.org/people/balloonhead/sounds/427365/) | balloonhead | CC0 | `asleep`, `asleep-two` |
+| [Wood Creak Single V1](https://freesound.org/people/Rudmer_Rotteveel/sounds/502505/) | Rudmer_Rotteveel | CC0 | `bed-spring`, `bump`, `lamp-swing`, `side-off`, `slippers`, `stove`, `wool-down` |
+| [Wood Creak Single V3](https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/) | Rudmer_Rotteveel | CC0 | `bed-spring`, `budge`, `bump`, `lamp-swing`, `side-off`, `side-on`, `slippers`, `wool-down` |
+| [Wood Creak Single V10](https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/) | Rudmer_Rotteveel | CC0 | `bed-spring`, `budge`, `bump`, `lamp-swing`, `side-on`, `slippers`, `stove`, `wool-down` |
+| [Foley_Cloth_Movement_Jacket_96khz.wav](https://freesound.org/people/Nox_Sound/sounds/555307/) | Nox_Sound | CC0 | `bed-spring`, `budge`, `slippers`, `wool-down`, `wool-up` |
+| [Walking on a wood floor.wav](https://freesound.org/people/tgerginov/sounds/567147/) | tgerginov | CC0 | `slippers` |
+| [Quiet winter woods wind Dec 18 2024](https://freesound.org/people/kvgarlic/sounds/781681/) | kvgarlic | CC0 | `asleep-two` |
+| [Greylag · iNaturalist 182384](https://www.inaturalist.org/sounds/182384) | (c) Christoph Moning | CC BY 4.0 | `snuffle-b` |
+| [Greylag · iNaturalist 163119](https://www.inaturalist.org/sounds/163119) | (c) Christoph Moning | CC BY 4.0 | `snuffle-a` |
+| [Geese multiple angry shouting hissing close.wav](https://freesound.org/people/breiti/sounds/411760/) | breiti | CC0 | `snuffle-a`, `snuffle-b` |
+| [Water splash 10 shots](https://freesound.org/people/vibe_crc/sounds/50623/) | vibe_crc | CC0 | `splash` |
+| [Water splash 2](https://freesound.org/people/Adam_N/sounds/164593/) | Adam_N | CC0 | `splash` |
+| [Splashing water](https://freesound.org/people/rafael45/sounds/241846/) | rafael45 | CC0 | `splash` |
+| [Wet footsteps in small shower cabin](https://freesound.org/people/RutgerMuller/sounds/51147/) | RutgerMuller | CC0 | `splash` |
+| [News Paper, open, fold, crinkle.mp3](https://freesound.org/people/JohnsonBrandEditing/sounds/173935/) | JohnsonBrandEditing | CC0 | `newspaper` |
+| [Bag Crumple](https://freesound.org/people/thedapperdan/sounds/199931/) | thedapperdan | CC0 | `newspaper` |
