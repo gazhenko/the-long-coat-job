@@ -2,7 +2,7 @@
   "cues": {
     "nephew-ghost": {
       "bus": "voice",
-      "gain": 0.7,
+      "gain": 0.59,
       "files": [
         "nephew-ghost-1.ogg",
         "nephew-ghost-2.ogg",
@@ -20,7 +20,7 @@
     },
     "batch-hm": {
       "bus": "voice",
-      "gain": 0.7,
+      "gain": 0.59,
       "files": [
         "batch-hm-1.ogg",
         "batch-hm-2.ogg",
@@ -30,7 +30,7 @@
     },
     "batch-pleased": {
       "bus": "voice",
-      "gain": 0.7,
+      "gain": 0.59,
       "files": [
         "batch-pleased-1.ogg",
         "batch-pleased-2.ogg",
@@ -38,13 +38,13 @@
       ]
     },
     "batch-no": {
-      "bus": "voice",
-      "gain": 0.7,
       "files": [
-        "batch-no-1.ogg",
-        "batch-no-2.ogg",
-        "batch-no-3.ogg"
-      ]
+        "batch-no-field-01.ogg",
+        "batch-no-field-02.ogg",
+        "batch-no-field-03.ogg"
+      ],
+      "bus": "voice",
+      "gain": 0.62
     },
     "sneeze": {
       "bus": "voice",

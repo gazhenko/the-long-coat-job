@@ -90,3 +90,5 @@ Freesound originals, including cuts distributed by [FSD50K](https://zenodo.org/r
 | [goose calling.WAV](https://freesound.org/people/cupido-1/sounds/519646/) | cupido-1 | CC0 | `sneeze` |
 | [Goose Trumpet (loud honk) - Best Capture](https://freesound.org/people/el_boss/sounds/740197/) | el_boss | CC0 | `sneeze` |
 | [Waterfowl - Brown Chinese Goose; Female Honk, Close Perspective](https://freesound.org/people/TheKingOfGeeks360/sounds/829858/) | TheKingOfGeeks360 | CC0 | `sneeze` |
+
+`batch-no` uses a single continuous take of GotSka81’s CC0 hum (275808 above), trimmed and high-passed.

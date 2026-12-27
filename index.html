@@ -1,6 +1,21 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
+<script>
+/* Now and then the server says "busy" instead of handing out a file (503), and a page that has not got everything stays behind its curtain for ever.
+   So it comes once more by itself, three times a minute at most. Part of every page, before anything that can be late (vite.config.ts). */
+window.__again = function () {
+  if (window.__coming) return true
+  try {
+    var k = 'goose-again', now = Date.now(), l = (sessionStorage.getItem(k) || '').split(' ').filter(function (t) { return now - t < 60000 }), p = document.querySelector('#curtain p')
+    if (l.length > 2) { if (p) { p.textContent = 'Nobody is answering the door. Knock again with F5.'; p.className = 'on' } return false }
+    sessionStorage.setItem(k, l.concat(now).join(' ')); window.__coming = true; setTimeout(function () { location.reload() }, 400 * Math.pow(3, l.length)); return true
+  } catch (e) { return false }
+}
+addEventListener('error', function (e) { var t = e.target; if (t && (t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && /stylesheet|modulepreload/.test(t.rel)))) window.__again() }, true)
+</script>
+
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#120b0a">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
@@ -14,9 +29,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="module" crossorigin src="./assets/index-BrVWmD5N.js"></script>
+<script type="module" crossorigin src="./assets/index-Cl43mKSS.js"></script>
 <link rel="modulepreload" crossorigin href="./assets/style-Ivkc-QVo.js">
-<link rel="modulepreload" crossorigin href="./assets/save-DNHx-HtT.js">
+<link rel="modulepreload" crossorigin href="./assets/get-CXHsx2U6.js">
 <link rel="stylesheet" crossorigin href="./assets/style-IGe-ROkx.css">
 <link rel="stylesheet" crossorigin href="./assets/index-CVtSBM59.css">
 <link rel="stylesheet" crossorigin href="./assets/style-Ee_DwcZL.css">

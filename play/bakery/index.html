@@ -1,12 +1,27 @@
 <!doctype html>
 <html lang="en">
-<script type="module" crossorigin src="../../assets/bakery-CWIIw2uQ.js"></script>
+<meta charset="utf-8">
+<script>
+/* Now and then the server says "busy" instead of handing out a file (503), and a page that has not got everything stays behind its curtain for ever.
+   So it comes once more by itself, three times a minute at most. Part of every page, before anything that can be late (vite.config.ts). */
+window.__again = function () {
+  if (window.__coming) return true
+  try {
+    var k = 'goose-again', now = Date.now(), l = (sessionStorage.getItem(k) || '').split(' ').filter(function (t) { return now - t < 60000 }), p = document.querySelector('#curtain p')
+    if (l.length > 2) { if (p) { p.textContent = 'Nobody is answering the door. Knock again with F5.'; p.className = 'on' } return false }
+    sessionStorage.setItem(k, l.concat(now).join(' ')); window.__coming = true; setTimeout(function () { location.reload() }, 400 * Math.pow(3, l.length)); return true
+  } catch (e) { return false }
+}
+addEventListener('error', function (e) { var t = e.target; if (t && (t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && /stylesheet|modulepreload/.test(t.rel)))) window.__again() }, true)
+</script>
+
+<script type="module" crossorigin src="../../assets/bakery-CacOgkKv.js"></script>
 <link rel="modulepreload" crossorigin href="../../assets/style-Ivkc-QVo.js">
-<link rel="modulepreload" crossorigin href="../../assets/save-DNHx-HtT.js">
-<link rel="modulepreload" crossorigin href="../../assets/bits-B-0_GMWm.js">
-<link rel="modulepreload" crossorigin href="../../assets/napkin-BngpJMVS.js">
-<link rel="modulepreload" crossorigin href="../../assets/night-DbDzILhp.js">
-<link rel="modulepreload" crossorigin href="../../assets/audience-CbXeVH4s.js">
+<link rel="modulepreload" crossorigin href="../../assets/get-CXHsx2U6.js">
+<link rel="modulepreload" crossorigin href="../../assets/bits-B1wQpQt4.js">
+<link rel="modulepreload" crossorigin href="../../assets/napkin-qZbYUuiC.js">
+<link rel="modulepreload" crossorigin href="../../assets/night-BT7uu24f.js">
+<link rel="modulepreload" crossorigin href="../../assets/audience-DnAvjMtc.js">
 <link rel="stylesheet" crossorigin href="../../assets/style-IGe-ROkx.css">
 <link rel="stylesheet" crossorigin href="../../assets/bits-OeaHVvHU.css">
 

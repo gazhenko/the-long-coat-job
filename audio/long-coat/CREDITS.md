@@ -15,13 +15,13 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [05 - Snore male.wav](https://freesound.org/people/14GPanskaMuzatko_Matej/sounds/419783/) | 14GPanskaMuzatko_Matej | CC0 | `snore` |
 | [Wood impact 1.wav](https://freesound.org/people/Adam_N/sounds/164587/) | Adam_N | CC0 | `crash-stall`, `fall-crate`, `launch`, `plank` |
 | [flaggstaff_cord.wav](https://freesound.org/people/aerror/sounds/181936/) | aerror | CC0 | `awning`, `rope` |
-| [Fabric Flap.wav](https://freesound.org/people/akennedybrewer/sounds/389170/) | akennedybrewer | CC0 | `cloth-flap`, `flap`, `shake`, `ui-swap` |
+| [Fabric Flap.wav](https://freesound.org/people/akennedybrewer/sounds/389170/) | akennedybrewer | CC0 | `cloth-flap`, `shake`, `ui-swap` |
 | [church_bell_fischerhude_short](https://freesound.org/people/akke_h/sounds/259278/) | akke_h | CC0 | `bell`, `duet-perfect` |
 | [short - female - laugh - chuckle - giggle -  AIFF 24 bits](https://freesound.org/people/amoyssiadis/sounds/397673/) | amoyssiadis | CC0 | `lady-question` |
-| [Wing Flap (Flag Flapping) 4a](https://freesound.org/people/ani_music/sounds/244976/) | ani_music | CC0 | `basket-catch`, `cloth-flap`, `fall-over`, `flap`, `flap-big`, `land` |
-| [Wing Flap (Flag Flapping) 3a](https://freesound.org/people/ani_music/sounds/244977/) | ani_music | CC0 | `awning`, `cloth-flap`, `cloth-grab`, `fall-over`, `flap`, `flap-big`, `land`, `ui-join` |
-| [Wing Flap (Flag Flapping) 2a](https://freesound.org/people/ani_music/sounds/244978/) | ani_music | CC0 | `basket-catch`, `cloth-flap`, `fall-over`, `flap`, `flap-big`, `land` |
-| [Wing Flap (Flag Flapping) 1a](https://freesound.org/people/ani_music/sounds/244979/) | ani_music | CC0 | `awning`, `cloth-flap`, `cloth-grab`, `flap` |
+| [Wing Flap (Flag Flapping) 4a](https://freesound.org/people/ani_music/sounds/244976/) | ani_music | CC0 | `basket-catch`, `cloth-flap`, `fall-over`, `land` |
+| [Wing Flap (Flag Flapping) 3a](https://freesound.org/people/ani_music/sounds/244977/) | ani_music | CC0 | `awning`, `cloth-flap`, `cloth-grab`, `fall-over`, `land`, `ui-join` |
+| [Wing Flap (Flag Flapping) 2a](https://freesound.org/people/ani_music/sounds/244978/) | ani_music | CC0 | `basket-catch`, `cloth-flap`, `fall-over`, `land` |
+| [Wing Flap (Flag Flapping) 1a](https://freesound.org/people/ani_music/sounds/244979/) | ani_music | CC0 | `awning`, `cloth-flap`, `cloth-grab` |
 | [pentax me - film wind 03.wav](https://freesound.org/people/Anthousai/sounds/337178/) | Anthousai | CC0 | `film-stop`, `grab`, `release`, `ui-ok`, `ui-swap` |
 | [Short Swooshes.wav](https://freesound.org/people/CapsLok/sounds/181263/) | CapsLok | CC0 | `hat-tip`, `launch`, `pram-jump`, `release`, `swing` |
 | [ripping cloth.wav](https://freesound.org/people/cognito%20perceptu/sounds/266190/) | cognito perceptu | CC0 | `basket-drag`, `cloth-grab`, `rope` |
@@ -34,7 +34,7 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [Hiking Boot Footsteps on Grass](https://freesound.org/people/Fission9/sounds/521587/) | Fission9 | CC0 | `step-grass` |
 | [Women gasping.wav](https://freesound.org/people/FloydP/sounds/346213/) | FloydP | CC0 | `lady-gasp` |
 | [Baby Language - Huh?.wav](https://freesound.org/people/FunWithSound/sounds/416688/) | FunWithSound | CC0 | `lady-question` |
-| [Footsteps boots.wav](https://freesound.org/people/gpag1/sounds/392483/) | gpag1 | CC0 | `land`, `step-boots`, `step-cobble` |
+| [Footsteps boots.wav](https://freesound.org/people/gpag1/sounds/392483/) | gpag1 | CC0 | `land`, `step-boots` |
 | [brush_hit_small.aif](https://freesound.org/people/Heigh-hoo/sounds/20296/) | Heigh-hoo | CC0 | `gander`, `getaway`, `sneak`, `title` |
 | [emptycanrattle.wav](https://freesound.org/people/ipears1/sounds/118073/) | ipears1 | CC0 | `crash-stall`, `fall-bucket` |
 | [fullcanrattle.wav](https://freesound.org/people/ipears1/sounds/118075/) | ipears1 | CC0 | `pram-land` |
@@ -42,7 +42,6 @@ Freesound recordings, including excerpts distributed through [FSD50K](https://ze
 | [Duck - Chasing eachother 2 - 96kHz.wav](https://freesound.org/people/JarredGibb/sounds/233135/) | JarredGibb | CC0 | `quack`, `quack-long` |
 | [wood_toy_wheel.aif](https://freesound.org/people/joseph.larralde/sounds/352423/) | joseph.larralde | CC0 | `basket-catch`, `basket-drag`, `hat-on`, `revolving-door`, `ui-join`, `wobble` |
 | [Spring loaded release](https://freesound.org/people/KieranKeegan/sounds/418229/) | KieranKeegan | CC0 | `hook`, `launch`, `pram-jump`, `pram-land` |
-| [Footsteps_Stone_2.wav](https://freesound.org/people/KieranKeegan/sounds/422756/) | KieranKeegan | CC0 | `step-cobble` |
 | [truck or cart pass heavy rattle metal wood stuff Gaza 2016.wav](https://freesound.org/people/kyles/sounds/406883/) | kyles | CC0 | `pram` |
 | [bark yelp dog small int.flac](https://freesound.org/people/kyles/sounds/452180/) | kyles | CC0 | `dog-yap` |
 | [Egg-Timer_Spring_Wind-up.wav](https://freesound.org/people/LamaMakesMusic/sounds/403518/) | LamaMakesMusic | CC0 | `film-stop` |
@@ -99,7 +98,7 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [S29-32 Goose wing flaps indoors; or indoor fight.wav](https://freesound.org/people/craigsmith/sounds/675961/) | craigsmith | CC0 | `flock-hush`, `flock-land` |
 | [sizzle2-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405755/) | davidh4976 | CC0 | `flash` |
 | [Old Vienna Accordion - C](https://freesound.org/people/DrMarcula/sounds/178092/) | DrMarcula | CC0 | `party` |
-| [Hmmmm! (Male)](https://freesound.org/people/GotSka81/sounds/275808/) | GotSka81 | CC0 | `sid-hm`, `sid-no` |
+| [Hmmmm! (Male)](https://freesound.org/people/GotSka81/sounds/275808/) | GotSka81 | CC0 | `sid-hm` |
 | [Writing pencil.wav](https://freesound.org/people/hawkdad73/sounds/270346/) | hawkdad73 | CC0 | `pencil`, `pencil-long` |
 | [brush_hit_small.aif](https://freesound.org/people/Heigh-hoo/sounds/20296/) | Heigh-hoo | CC0 | `lamp`, `pond`, `village-day` |
 | [truck_passes_by.wav](https://freesound.org/people/Heigh-hoo/sounds/69007/) | Heigh-hoo | CC0 | `lorry-pass` |
@@ -115,7 +114,6 @@ Additional uses of Freesound recordings, including CC0 clips from the FSD50K col
 | [Teapot Lid Large 170428_1477.wav](https://freesound.org/people/megashroom/sounds/390340/) | megashroom | CC0 | `cup-break`, `dot-stick`, `flash`, `tea-cup` |
 | [Pouring water from the kettle](https://freesound.org/people/Moonlight%20Dancer/sounds/213737/) | Moonlight Dancer | CC0 | `tea-pour` |
 | [thump- cloth](https://freesound.org/people/morganveilleux/sounds/389999/) | morganveilleux | CC0 | `belly`, `blanket`, `piano-bang`, `tap` |
-| [male long sigh- close](https://freesound.org/people/morganveilleux/sounds/389998/) | morganveilleux | CC0 | `sid-hm`, `sid-no` |
 | [Coin Drop Into Pot 2](https://freesound.org/people/Mrguff/sounds/369701/) | Mrguff | CC0 | `bucket-on` |
 | [door squeak](https://freesound.org/people/pigeonfriend/sounds/384065/) | pigeonfriend | CC0 | `hatch-open` |
 | [Metal doors opening keys](https://freesound.org/people/PITFACTORY/sounds/213724/) | PITFACTORY | CC0 | `hatch-shut` |
@@ -210,3 +208,12 @@ Original score for the CC0 VSCO 2 Community Edition bassoon and clarinet credite
 | [Wet footsteps in small shower cabin](https://freesound.org/people/RutgerMuller/sounds/51147/) | RutgerMuller | CC0 | `splash` |
 | [News Paper, open, fold, crinkle.mp3](https://freesound.org/people/JohnsonBrandEditing/sounds/173935/) | JohnsonBrandEditing | CC0 | `newspaper` |
 | [Bag Crumple](https://freesound.org/people/thedapperdan/sounds/199931/) | thedapperdan | CC0 | `newspaper` |
+
+## Field takes
+
+The two birds use continuous runs from Christoph Moning’s iNaturalist recordings 163119 and 182384 above for both talk and murmurs. Wingbeats are separate beats of craigsmith’s goose recording 675961. The footfalls are individual steps, trimmed and high-passed, from [FSD50K](https://zenodo.org/records/4060432).
+
+| Recording | Recordist | Licence | Cues |
+| --- | --- | --- | --- |
+| [paving_01c_barefeet_run.wav](https://freesound.org/people/sturmankin/sounds/273102/) | sturmankin | CC0 | `step-cobble` |
+| [wood_01c_barefeet_run.wav](https://freesound.org/people/sturmankin/sounds/273395/) | sturmankin | CC0 | `step-wood`, `step-jetty` |

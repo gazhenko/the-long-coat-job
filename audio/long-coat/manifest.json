@@ -29,17 +29,18 @@
     },
     "murmur-a": {
       "files": [
-        "beryl-murmur-01.ogg",
-        "beryl-murmur-02.ogg",
-        "beryl-murmur-03.ogg",
-        "beryl-murmur-04.ogg",
-        "beryl-murmur-05.ogg",
-        "beryl-murmur-06.ogg",
-        "beryl-murmur-07.ogg",
-        "beryl-murmur-08.ogg"
+        "murmur-a-field-01.ogg",
+        "murmur-a-field-02.ogg",
+        "murmur-a-field-03.ogg",
+        "murmur-a-field-04.ogg",
+        "murmur-a-field-05.ogg",
+        "murmur-a-field-06.ogg",
+        "murmur-a-field-07.ogg",
+        "murmur-a-field-08.ogg",
+        "murmur-a-field-09.ogg"
       ],
       "bus": "voice",
-      "gain": 0.5869
+      "gain": 0.59
     },
     "yelp-a": {
       "files": [
@@ -60,7 +61,7 @@
         "beryl-effort-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.6094
+      "gain": 0.37
     },
     "honk-b": {
       "files": [
@@ -91,17 +92,18 @@
     },
     "murmur-b": {
       "files": [
-        "stan-murmur-01.ogg",
-        "stan-murmur-02.ogg",
-        "stan-murmur-03.ogg",
-        "stan-murmur-04.ogg",
-        "stan-murmur-05.ogg",
-        "stan-murmur-06.ogg",
-        "stan-murmur-07.ogg",
-        "stan-murmur-08.ogg"
+        "murmur-b-field-01.ogg",
+        "murmur-b-field-02.ogg",
+        "murmur-b-field-03.ogg",
+        "murmur-b-field-04.ogg",
+        "murmur-b-field-05.ogg",
+        "murmur-b-field-06.ogg",
+        "murmur-b-field-07.ogg",
+        "murmur-b-field-08.ogg",
+        "murmur-b-field-09.ogg"
       ],
       "bus": "voice",
-      "gain": 0.6589
+      "gain": 0.65
     },
     "yelp-b": {
       "files": [
@@ -122,7 +124,7 @@
         "stan-effort-05.ogg"
       ],
       "bus": "voice",
-      "gain": 0.5405
+      "gain": 0.37
     },
     "hiss": {
       "files": [
@@ -151,7 +153,7 @@
         "greylag-duet-perfect-03.ogg"
       ],
       "bus": "voice",
-      "gain": 0.8229
+      "gain": 0.73
     },
     "whistle-up-short": {
       "files": [
@@ -284,7 +286,7 @@
         "lady-question-3.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.58
     },
     "constable-pleased": {
       "files": [
@@ -293,7 +295,7 @@
         "constable-pleased-3.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.58
     },
     "constable-hm": {
       "files": [
@@ -302,7 +304,7 @@
         "constable-hm-3.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.58
     },
     "constable-oi": {
       "files": [
@@ -318,7 +320,7 @@
         "vicar-2.ogg"
       ],
       "bus": "voice",
-      "gain": 0.73
+      "gain": 0.58
     },
     "got-it": {
       "files": [
@@ -340,23 +342,25 @@
     },
     "flap": {
       "files": [
-        "flap-1.ogg",
-        "flap-2.ogg",
-        "flap-3.ogg",
-        "flap-4.ogg",
-        "flap-5.ogg"
+        "flap-field-01.ogg",
+        "flap-field-02.ogg",
+        "flap-field-03.ogg",
+        "flap-field-04.ogg",
+        "flap-field-05.ogg"
       ],
       "bus": "sfx",
-      "gain": 0.66
+      "gain": 0.58
     },
     "flap-big": {
       "files": [
-        "flap-big-1.ogg",
-        "flap-big-2.ogg",
-        "flap-big-3.ogg"
+        "flap-big-field-01.ogg",
+        "flap-big-field-02.ogg",
+        "flap-big-field-03.ogg",
+        "flap-big-field-04.ogg",
+        "flap-big-field-05.ogg"
       ],
       "bus": "sfx",
-      "gain": 0.75
+      "gain": 0.64
     },
     "step-grass": {
       "files": [
@@ -367,7 +371,7 @@
         "step-grass-5.ogg"
       ],
       "bus": "sfx",
-      "gain": 0.49
+      "gain": 0.36
     },
     "step-boots": {
       "files": [
@@ -383,12 +387,18 @@
     },
     "step-cobble": {
       "files": [
-        "step-cobble-1.ogg",
-        "step-cobble-2.ogg",
-        "step-cobble-3.ogg",
-        "step-cobble-4.ogg",
-        "step-cobble-5.ogg",
-        "step-cobble-6.ogg"
+        "step-cobble-field-01.ogg",
+        "step-cobble-field-02.ogg",
+        "step-cobble-field-03.ogg",
+        "step-cobble-field-04.ogg",
+        "step-cobble-field-05.ogg",
+        "step-cobble-field-06.ogg",
+        "step-cobble-field-07.ogg",
+        "step-cobble-field-08.ogg",
+        "step-cobble-field-09.ogg",
+        "step-cobble-field-10.ogg",
+        "step-cobble-field-11.ogg",
+        "step-cobble-field-12.ogg"
       ],
       "bus": "sfx",
       "gain": 0.52
@@ -936,7 +946,8 @@
       "loop": [
         10.48,
         16.1
-      ]
+      ],
+      "intro": true
     },
     "piano-1": {
       "files": [
@@ -1039,23 +1050,21 @@
     },
     "sid-hm": {
       "files": [
-        "sid-hm-1.ogg",
-        "sid-hm-2.ogg",
-        "sid-hm-3.ogg",
-        "sid-hm-4.ogg"
+        "sid-hm-field-01.ogg",
+        "sid-hm-field-02.ogg",
+        "sid-hm-field-03.ogg"
       ],
       "bus": "voice",
-      "gain": 0.76
+      "gain": 0.66
     },
     "sid-no": {
       "files": [
-        "sid-no-1.ogg",
-        "sid-no-2.ogg",
-        "sid-no-3.ogg",
-        "sid-no-4.ogg"
+        "sid-no-field-01.ogg",
+        "sid-no-field-02.ogg",
+        "sid-no-field-03.ogg"
       ],
       "bus": "voice",
-      "gain": 0.76
+      "gain": 0.63
     },
     "dot": {
       "files": [
@@ -1110,7 +1119,8 @@
       "loop": [
         3.1,
         48.1
-      ]
+      ],
+      "intro": true
     },
     "flock-chat": {
       "files": [
@@ -1180,62 +1190,32 @@
     },
     "talk-a": {
       "bus": "voice",
-      "gain": 0.64,
+      "gain": 0.6,
       "files": [
-        "beryl-talk-01.ogg",
-        "beryl-talk-02.ogg",
-        "beryl-talk-03.ogg",
-        "beryl-talk-04.ogg",
-        "beryl-talk-05.ogg",
-        "beryl-talk-06.ogg",
-        "beryl-talk-07.ogg",
-        "beryl-talk-08.ogg",
-        "beryl-talk-09.ogg",
-        "beryl-talk-10.ogg",
-        "beryl-talk-11.ogg",
-        "beryl-talk-12.ogg",
-        "beryl-talk-13.ogg",
-        "beryl-talk-14.ogg",
-        "beryl-talk-15.ogg",
-        "beryl-talk-16.ogg",
-        "beryl-talk-17.ogg",
-        "beryl-talk-18.ogg",
-        "beryl-talk-19.ogg",
-        "beryl-talk-20.ogg",
-        "beryl-talk-21.ogg",
-        "beryl-talk-22.ogg",
-        "beryl-talk-23.ogg",
-        "beryl-talk-24.ogg"
+        "murmur-a-field-05.ogg",
+        "murmur-a-field-09.ogg",
+        "murmur-a-field-08.ogg",
+        "murmur-a-field-02.ogg",
+        "murmur-a-field-03.ogg",
+        "murmur-a-field-07.ogg",
+        "murmur-a-field-01.ogg",
+        "murmur-a-field-04.ogg",
+        "murmur-a-field-06.ogg"
       ]
     },
     "talk-b": {
       "bus": "voice",
-      "gain": 0.64,
+      "gain": 0.69,
       "files": [
-        "stan-talk-01.ogg",
-        "stan-talk-02.ogg",
-        "stan-talk-03.ogg",
-        "stan-talk-04.ogg",
-        "stan-talk-05.ogg",
-        "stan-talk-06.ogg",
-        "stan-talk-07.ogg",
-        "stan-talk-08.ogg",
-        "stan-talk-09.ogg",
-        "stan-talk-10.ogg",
-        "stan-talk-11.ogg",
-        "stan-talk-12.ogg",
-        "stan-talk-13.ogg",
-        "stan-talk-14.ogg",
-        "stan-talk-15.ogg",
-        "stan-talk-16.ogg",
-        "stan-talk-17.ogg",
-        "stan-talk-18.ogg",
-        "stan-talk-19.ogg",
-        "stan-talk-20.ogg",
-        "stan-talk-21.ogg",
-        "stan-talk-22.ogg",
-        "stan-talk-23.ogg",
-        "stan-talk-24.ogg"
+        "murmur-b-field-06.ogg",
+        "murmur-b-field-02.ogg",
+        "murmur-b-field-07.ogg",
+        "murmur-b-field-04.ogg",
+        "murmur-b-field-05.ogg",
+        "murmur-b-field-08.ogg",
+        "murmur-b-field-01.ogg",
+        "murmur-b-field-03.ogg",
+        "murmur-b-field-09.ogg"
       ]
     },
     "alarm-a": {
@@ -1512,6 +1492,30 @@
       ],
       "bus": "sfx",
       "gain": 0.7
+    },
+    "step-wood": {
+      "files": [
+        "step-wood-field-01.ogg",
+        "step-wood-field-02.ogg",
+        "step-wood-field-03.ogg",
+        "step-wood-field-04.ogg",
+        "step-wood-field-05.ogg",
+        "step-wood-field-06.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.36
+    },
+    "step-jetty": {
+      "files": [
+        "step-wood-field-01.ogg",
+        "step-wood-field-02.ogg",
+        "step-wood-field-03.ogg",
+        "step-wood-field-04.ogg",
+        "step-wood-field-05.ogg",
+        "step-wood-field-06.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.3
     }
   },
   "music": {
