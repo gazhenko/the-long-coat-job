@@ -1,0 +1,797 @@
+{
+  "music": {
+    "halves": {
+      "gain": 0.61,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 120,
+      "stems": {
+        "a": "halves-a.ogg",
+        "b": "halves-b.ogg"
+      }
+    },
+    "whole": {
+      "gain": 0.49,
+      "end": 5.0,
+      "files": [
+        "whole.ogg"
+      ]
+    },
+    "post": {
+      "gain": 0.56,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 120,
+      "stems": {
+        "bed": "post-bed.ogg",
+        "a": "post-a.ogg",
+        "b": "post-b.ogg"
+      }
+    },
+    "tube-note": {
+      "gain": 0.33,
+      "end": 6.0,
+      "files": [
+        "tube-note.ogg"
+      ]
+    },
+    "sewing-1": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-1.ogg"
+      ]
+    },
+    "sewing-2": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-2.ogg"
+      ]
+    },
+    "sewing-3": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-3.ogg"
+      ]
+    },
+    "sewing-4": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-4.ogg"
+      ]
+    },
+    "sewing-5": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-5.ogg"
+      ]
+    },
+    "sewing-6": {
+      "gain": 0.52,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 80,
+      "files": [
+        "sewing-6.ogg"
+      ]
+    },
+    "bolster": {
+      "gain": 0.61,
+      "loop": [
+        0.12,
+        50.12
+      ],
+      "beats": 3,
+      "bpm": 108,
+      "stems": {
+        "bed": "bolster-bed.ogg",
+        "a": "bolster-a.ogg",
+        "b": "bolster-b.ogg"
+      }
+    },
+    "pillow-fight": {
+      "gain": 0.66,
+      "loop": [
+        0.12,
+        51.32
+      ],
+      "beats": 4,
+      "bpm": 150,
+      "files": [
+        "pillow-fight.ogg"
+      ]
+    },
+    "bed-ride": {
+      "gain": 0.66,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 160,
+      "files": [
+        "bed-ride.ogg"
+      ]
+    },
+    "after-fight": {
+      "gain": 0.39,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 60,
+      "files": [
+        "after-fight.ogg"
+      ]
+    },
+    "sheep": {
+      "gain": 0.4,
+      "loop": [
+        0.12,
+        48.12
+      ],
+      "beats": 4,
+      "bpm": 60,
+      "files": [
+        "sheep.ogg"
+      ]
+    },
+    "lullaby-a": {
+      "files": [
+        "lullaby-a-1.ogg",
+        "lullaby-a-2.ogg",
+        "lullaby-a-3.ogg",
+        "lullaby-a-4.ogg"
+      ],
+      "gain": 0.56,
+      "end": 4
+    },
+    "lullaby-b": {
+      "files": [
+        "lullaby-b-1.ogg",
+        "lullaby-b-2.ogg",
+        "lullaby-b-3.ogg",
+        "lullaby-b-4.ogg"
+      ],
+      "gain": 0.56,
+      "end": 4
+    }
+  },
+  "cues": {
+    "castors": {
+      "files": [
+        "castors-1.ogg"
+      ],
+      "gain": 0.56,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.12
+      ]
+    },
+    "push-off": {
+      "files": [
+        "push-off-1.ogg",
+        "push-off-2.ogg",
+        "push-off-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "lamp-on": {
+      "files": [
+        "lamp-on-1.ogg",
+        "lamp-on-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "lamp-off": {
+      "files": [
+        "lamp-off-1.ogg",
+        "lamp-off-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "sheet": {
+      "files": [
+        "sheet-1.ogg",
+        "sheet-2.ogg",
+        "sheet-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "goods-lift": {
+      "files": [
+        "goods-lift-1.ogg"
+      ],
+      "gain": 0.63,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        6.12
+      ]
+    },
+    "footbridge": {
+      "files": [
+        "footbridge-1.ogg",
+        "footbridge-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "eider-walk": {
+      "files": [
+        "eider-walk-1.ogg"
+      ],
+      "gain": 0.69,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        8.12
+      ],
+      "bpm": 120
+    },
+    "eider": {
+      "files": [
+        "eider-field-04.ogg"
+      ],
+      "gain": 0.57,
+      "bus": "voice"
+    },
+    "feather-air": {
+      "files": [
+        "feather-air-1.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        46.12
+      ]
+    },
+    "tube-open": {
+      "files": [
+        "tube-open-1.ogg",
+        "tube-open-2.ogg",
+        "tube-open-3.ogg"
+      ],
+      "gain": 0.67,
+      "bus": "sfx"
+    },
+    "tube-send": {
+      "files": [
+        "tube-send-1.ogg",
+        "tube-send-2.ogg",
+        "tube-send-3.ogg",
+        "tube-send-4.ogg"
+      ],
+      "gain": 0.66,
+      "bus": "sfx"
+    },
+    "tube-arrive": {
+      "files": [
+        "tube-arrive-1.ogg",
+        "tube-arrive-2.ogg",
+        "tube-arrive-3.ogg",
+        "tube-arrive-4.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "sfx"
+    },
+    "tube-pipe": {
+      "files": [
+        "tube-pipe-1.ogg"
+      ],
+      "gain": 0.59,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        3.52
+      ]
+    },
+    "slate": {
+      "files": [
+        "slate-1.ogg",
+        "slate-2.ogg",
+        "slate-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "pressure": {
+      "files": [
+        "pressure-1.ogg"
+      ],
+      "gain": 0.5,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.32
+      ]
+    },
+    "stuck": {
+      "files": [
+        "stuck-1.ogg",
+        "stuck-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "blow-out": {
+      "files": [
+        "blow-out-1.ogg",
+        "blow-out-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "door-post": {
+      "files": [
+        "door-post-1.ogg",
+        "door-post-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "lights-out": {
+      "files": [
+        "lights-out-1.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "match": {
+      "files": [
+        "match-1.ogg",
+        "match-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "match-burn": {
+      "files": [
+        "match-burn-1.ogg"
+      ],
+      "gain": 0.34,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.12
+      ]
+    },
+    "drip": {
+      "files": [
+        "drip-1.ogg",
+        "drip-2.ogg",
+        "drip-3.ogg",
+        "drip-4.ogg"
+      ],
+      "gain": 0.65,
+      "bus": "sfx"
+    },
+    "breath-a": {
+      "files": [
+        "breath-a-1.ogg",
+        "breath-a-2.ogg",
+        "breath-a-3.ogg"
+      ],
+      "gain": 0.56,
+      "bus": "voice"
+    },
+    "breath-b": {
+      "files": [
+        "breath-b-1.ogg",
+        "breath-b-2.ogg",
+        "breath-b-3.ogg"
+      ],
+      "gain": 0.56,
+      "bus": "voice"
+    },
+    "snort-tube": {
+      "files": [
+        "snort-tube-1.ogg"
+      ],
+      "gain": 0.74,
+      "bus": "voice"
+    },
+    "feathers-tube": {
+      "files": [
+        "feathers-tube-1.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "dark": {
+      "files": [
+        "dark-1.ogg"
+      ],
+      "gain": 0.52,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        46.12
+      ]
+    },
+    "needle": {
+      "files": [
+        "needle-1.ogg",
+        "needle-2.ogg",
+        "needle-3.ogg",
+        "needle-4.ogg",
+        "needle-5.ogg",
+        "needle-6.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "thread": {
+      "files": [
+        "thread-1.ogg",
+        "thread-2.ogg",
+        "thread-3.ogg",
+        "thread-4.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "last-stitch": {
+      "files": [
+        "last-stitch-1.ogg"
+      ],
+      "gain": 0.72,
+      "bus": "sfx"
+    },
+    "run-dark": {
+      "files": [
+        "run-dark-1.ogg"
+      ],
+      "gain": 0.55,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.62
+      ],
+      "bpm": 80
+    },
+    "needles-200": {
+      "files": [
+        "needles-200-1.ogg"
+      ],
+      "gain": 0.66,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        9.12
+      ]
+    },
+    "bolster-drag": {
+      "files": [
+        "bolster-drag-1.ogg"
+      ],
+      "gain": 0.56,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.22
+      ]
+    },
+    "bolster-bump": {
+      "files": [
+        "bolster-bump-1.ogg",
+        "bolster-bump-2.ogg",
+        "bolster-bump-3.ogg",
+        "bolster-bump-4.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "bolster-squeeze": {
+      "files": [
+        "bolster-squeeze-1.ogg",
+        "bolster-squeeze-2.ogg",
+        "bolster-squeeze-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "plates": {
+      "files": [
+        "plates-1.ogg",
+        "plates-2.ogg",
+        "plates-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "bottles": {
+      "files": [
+        "bottles-1.ogg",
+        "bottles-2.ogg",
+        "bottles-3.ogg",
+        "bottles-4.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "vase-roll": {
+      "files": [
+        "vase-roll-1.ogg"
+      ],
+      "gain": 0.58,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        2.42
+      ]
+    },
+    "vase-catch": {
+      "files": [
+        "vase-catch-1.ogg",
+        "vase-catch-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "glass-lift": {
+      "files": [
+        "glass-lift-1.ogg"
+      ],
+      "gain": 0.57,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        5.12
+      ]
+    },
+    "maurice-snore": {
+      "files": [
+        "maurice-snore-1.ogg"
+      ],
+      "gain": 0.72,
+      "bus": "voice"
+    },
+    "pillow-throw": {
+      "files": [
+        "pillow-throw-1.ogg",
+        "pillow-throw-2.ogg",
+        "pillow-throw-3.ogg",
+        "pillow-throw-4.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "pillow-hit": {
+      "files": [
+        "soft-fold-01.ogg",
+        "soft-fold-02.ogg",
+        "soft-fold-03.ogg",
+        "soft-fold-04.ogg",
+        "soft-fall-01.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "pillow-burst": {
+      "files": [
+        "pillow-burst-1.ogg",
+        "pillow-burst-2.ogg",
+        "pillow-burst-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "cannon": {
+      "files": [
+        "cannon-1.ogg",
+        "cannon-2.ogg",
+        "cannon-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "eider-laugh": {
+      "files": [
+        "eider-laugh-1.ogg",
+        "eider-laugh-2.ogg",
+        "eider-laugh-3.ogg",
+        "eider-laugh-4.ogg"
+      ],
+      "gain": 0.71,
+      "bus": "voice"
+    },
+    "sid-laugh": {
+      "files": [
+        "sid-laugh-1.ogg",
+        "sid-laugh-2.ogg",
+        "sid-laugh-3.ogg",
+        "sid-laugh-4.ogg"
+      ],
+      "gain": 0.71,
+      "bus": "voice"
+    },
+    "chandelier-ring": {
+      "files": [
+        "chandelier-ring-1.ogg",
+        "chandelier-ring-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "tiger-roll": {
+      "files": [
+        "tiger-roll-1.ogg"
+      ],
+      "gain": 0.61,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.12
+      ]
+    },
+    "bed-roll": {
+      "files": [
+        "bed-roll-1.ogg"
+      ],
+      "gain": 0.63,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        4.62
+      ]
+    },
+    "bed-stairs": {
+      "files": [
+        "bed-stairs-1.ogg"
+      ],
+      "gain": 0.63,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        3.12
+      ]
+    },
+    "feathers-down": {
+      "files": [
+        "feathers-down-1.ogg"
+      ],
+      "gain": 0.47,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        12.12
+      ]
+    },
+    "attic": {
+      "files": [
+        "attic-1.ogg"
+      ],
+      "gain": 0.61,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        46.12
+      ]
+    },
+    "sheep-trot": {
+      "files": [
+        "sheep-trot-1.ogg"
+      ],
+      "gain": 0.58,
+      "bus": "sfx",
+      "loop": [
+        0.12,
+        8.12
+      ],
+      "bpm": 60
+    },
+    "sheep-yawn": {
+      "files": [
+        "sheep-yawn-1.ogg",
+        "sheep-yawn-2.ogg",
+        "sheep-yawn-3.ogg",
+        "sheep-yawn-4.ogg"
+      ],
+      "gain": 0.52,
+      "bus": "voice"
+    },
+    "sheep-lie": {
+      "files": [
+        "sheep-lie-1.ogg",
+        "sheep-lie-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "down-count": {
+      "files": [
+        "soft-count-01.ogg",
+        "soft-count-03.ogg",
+        "soft-count-04.ogg",
+        "soft-count-05.ogg",
+        "soft-count-06.ogg",
+        "soft-count-07.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "voice"
+    },
+    "down-goose": {
+      "files": [
+        "soft-answer-01.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "voice"
+    },
+    "down-kind": {
+      "files": [
+        "soft-answer-02.ogg",
+        "down-field-10.ogg",
+        "down-field-02.ogg"
+      ],
+      "gain": 0.68,
+      "bus": "voice"
+    },
+    "clink": {
+      "files": [
+        "clink-1.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "egg-lift": {
+      "files": [
+        "egg-lift-1.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "eider-quiet": {
+      "files": [
+        "eider-field-06.ogg"
+      ],
+      "gain": 0.57,
+      "bus": "voice"
+    }
+  }
+}

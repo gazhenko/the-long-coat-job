@@ -1,0 +1,152 @@
+{
+  "cues": {
+    "inspector-hm": {
+      "files": [
+        "inspector-hm-1.ogg",
+        "inspector-hm-2.ogg",
+        "inspector-hm-3.ogg",
+        "inspector-hm-4.ogg",
+        "inspector-hm-5.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "voice"
+    },
+    "inspector-what": {
+      "files": [
+        "inspector-what-1.ogg",
+        "inspector-what-2.ogg",
+        "inspector-what-3.ogg",
+        "inspector-what-4.ogg",
+        "inspector-what-5.ogg",
+        "inspector-what-6.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "voice"
+    },
+    "inspector-says": {
+      "files": [
+        "inspector-says-1.ogg",
+        "inspector-says-2.ogg",
+        "inspector-says-3.ogg",
+        "inspector-says-4.ogg",
+        "inspector-says-5.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "voice"
+    },
+    "down-says": {
+      "files": [
+        "down-says-1.ogg",
+        "down-says-2.ogg",
+        "down-says-3.ogg",
+        "down-says-4.ogg",
+        "down-says-5.ogg",
+        "down-says-6.ogg",
+        "down-says-7.ogg"
+      ],
+      "gain": 0.76,
+      "bus": "voice"
+    },
+    "down-door": {
+      "files": [
+        "down-door-1.ogg",
+        "down-door-2.ogg",
+        "down-door-3.ogg",
+        "down-door-4.ogg",
+        "down-door-5.ogg",
+        "down-door-6.ogg",
+        "down-door-7.ogg"
+      ],
+      "gain": 0.9,
+      "bus": "voice"
+    },
+    "inspector-door": {
+      "files": [
+        "inspector-door-1.ogg",
+        "inspector-door-2.ogg"
+      ],
+      "gain": 0.8,
+      "bus": "voice"
+    },
+    "window": {
+      "files": [
+        "window-1.ogg",
+        "window-2.ogg",
+        "window-3.ogg",
+        "window-4.ogg",
+        "window-5.ogg"
+      ],
+      "gain": 0.8,
+      "bus": "voice"
+    },
+    "glass-rub": {
+      "files": [
+        "glass-rub-1.ogg",
+        "glass-rub-2.ogg",
+        "glass-rub-3.ogg"
+      ],
+      "gain": 0.6,
+      "bus": "sfx"
+    },
+    "coats-clack": {
+      "files": [
+        "coats-clack-1.ogg",
+        "coats-clack-2.ogg",
+        "coats-clack-3.ogg",
+        "coats-clack-4.ogg",
+        "coats-clack-5.ogg",
+        "coats-clack-6.ogg",
+        "coats-clack-7.ogg",
+        "coats-clack-8.ogg"
+      ],
+      "gain": 0.6,
+      "bus": "sfx"
+    },
+    "coats-thump": {
+      "files": [
+        "coats-thump-1.ogg",
+        "coats-thump-2.ogg"
+      ],
+      "gain": 0.8,
+      "bus": "sfx"
+    },
+    "wagon-creak": {
+      "files": [
+        "wagon-creak-1.ogg",
+        "wagon-creak-2.ogg",
+        "wagon-creak-3.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "rail-joint": {
+      "files": [
+        "rail-joint-1.ogg",
+        "rail-joint-2.ogg"
+      ],
+      "gain": 0.7,
+      "bus": "sfx"
+    },
+    "pump": {
+      "files": [
+        "pump-1.ogg",
+        "pump-2.ogg"
+      ],
+      "gain": 0.5,
+      "bus": "sfx"
+    },
+    "ratchet": {
+      "files": [
+        "ratchet-1.ogg",
+        "ratchet-2.ogg",
+        "ratchet-3.ogg",
+        "ratchet-4.ogg",
+        "ratchet-5.ogg",
+        "ratchet-6.ogg"
+      ],
+      "gain": 0.6,
+      "bus": "sfx"
+    }
+  },
+  "music": {}
+}

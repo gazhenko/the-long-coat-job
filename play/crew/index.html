@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<script>
+/* Now and then the server says "busy" instead of handing out a file (503), and a page that has not got everything stays behind its curtain for ever.
+   So it comes once more by itself, three times a minute at most. Part of every page, before anything that can be late (vite.config.ts). */
+window.__again = function () {
+  if (window.__coming) return true
+  try {
+    var k = 'goose-again', now = Date.now(), l = (sessionStorage.getItem(k) || '').split(' ').filter(function (t) { return now - t < 60000 }), p = document.querySelector('#curtain p')
+    if (l.length > 2) { if (p) { p.textContent = 'Nobody is answering the door. Knock again with F5.'; p.className = 'on' } return false }
+    sessionStorage.setItem(k, l.concat(now).join(' ')); window.__coming = true; setTimeout(function () { location.reload() }, 400 * Math.pow(3, l.length)); return true
+  } catch (e) { return false }
+}
+addEventListener('error', function (e) { var t = e.target; if (t && (t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && /stylesheet|modulepreload/.test(t.rel)))) window.__again() }, true)
+</script>
+
+<script type="module" crossorigin src="../../assets/crew-BGHCqQkY.js"></script>
+<link rel="modulepreload" crossorigin href="../../assets/style-Ivkc-QVo.js">
+<link rel="modulepreload" crossorigin href="../../assets/get-C6exH3Is.js">
+<link rel="modulepreload" crossorigin href="../../assets/set-Bc-FFsxw.js">
+<link rel="modulepreload" crossorigin href="../../assets/rehearsal-CopiYvYH.js">
+<link rel="modulepreload" crossorigin href="../../assets/day-Dy-X3HMX.js">
+<link rel="modulepreload" crossorigin href="../../assets/camera-DvHFcaIw.js">
+<link rel="modulepreload" crossorigin href="../../assets/flock-RV-ijOYx.js">
+<link rel="modulepreload" crossorigin href="../../assets/hats-L16h20bs.js">
+<link rel="modulepreload" crossorigin href="../../assets/cast-DDr00Gfb.js">
+<link rel="modulepreload" crossorigin href="../../assets/wind-BRpFx90r.js">
+<link rel="modulepreload" crossorigin href="../../assets/film-DXMMdlNI.js">
+<link rel="modulepreload" crossorigin href="../../assets/dressing-Q4NuHqAB.js">
+<link rel="modulepreload" crossorigin href="../../assets/bits-Bobs161C.js">
+<link rel="modulepreload" crossorigin href="../../assets/snow-BBUzqkdu.js">
+<link rel="modulepreload" crossorigin href="../../assets/village-eicIC8rt.js">
+<link rel="modulepreload" crossorigin href="../../assets/major-CCV0P_S2.js">
+<link rel="modulepreload" crossorigin href="../../assets/crowd-DHXvajuo.js">
+<link rel="modulepreload" crossorigin href="../../assets/sheer-FdpJhwd6.js">
+<link rel="modulepreload" crossorigin href="../../assets/folk-CAtmUVUE.js">
+<link rel="modulepreload" crossorigin href="../../assets/napkin-BsqePZ7_.js">
+<link rel="modulepreload" crossorigin href="../../assets/napkin-C_gx4t9Y.js">
+<link rel="modulepreload" crossorigin href="../../assets/mat-Bm7Uy8B2.js">
+<link rel="modulepreload" crossorigin href="../../assets/homeMoon-DKaYD1zT.js">
+<link rel="modulepreload" crossorigin href="../../assets/lens-BcGwDV1c.js">
+<link rel="modulepreload" crossorigin href="../../assets/roofs-CLguq_gk.js">
+<link rel="modulepreload" crossorigin href="../../assets/solid-DqFYvSWt.js">
+<link rel="modulepreload" crossorigin href="../../assets/water-CL67Av2g.js">
+<link rel="modulepreload" crossorigin href="../../assets/odette-DS8CLyvI.js">
+<link rel="stylesheet" crossorigin href="../../assets/style-IGe-ROkx.css">
+<link rel="stylesheet" crossorigin href="../../assets/set-OeaHVvHU.css">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<title>The Long Coat Job</title>
+<!-- What one sees while a page loads. It is part of the page itself (vite.config.ts), so it is there before anything
+     else, and it moves without the main thread, which is busy building a village. hud.ts does up the buttons. -->
+<div id="curtain"><style>#curtain{z-index:9;background:#2f6d73 radial-gradient(circle at 50% 38%,#ffffff1c,#0000 62%);transition:transform .75s cubic-bezier(.6,0,.7,.3);animation:.35s c-in;position:fixed;inset:0;overflow:hidden}@keyframes c-in{0%{opacity:0}}#curtain:before{content:"";background:repeating-linear-gradient(83deg,#0000000d 0 3px,#0000 3px 7px),repeating-linear-gradient(-7deg,#ffffff08 0 2px,#0000 2px 6px);position:absolute;inset:0}#curtain.up{transform:translateY(-104%)}#curtain .man{aspect-ratio:400/600;height:84vh;position:absolute;bottom:-1vh;left:50%;overflow:visible;transform:translate(-50%)}#curtain .man>*{position:absolute;inset:0}#curtain svg{width:100%;height:100%;display:block;overflow:visible}#curtain .he,#curtain .she,#curtain .hat{will-change:transform;animation:none;transform:translateY(35%)}#curtain .she{animation-name:c-she}#curtain .he{animation-name:c-he}#curtain .hat{animation-name:c-hat;transform:translateY(27%)}@keyframes c-she{0%{transform:translateY(35%)}5%,14%{transform:translateY(0)}15%,26%{transform:translateY(1%)scaleX(-1)}27%,40%{transform:translateY(0)}45%,to{transform:translateY(35%)}}@keyframes c-he{0%,50%{transform:translateY(35%)scaleX(-1)}55%,66%{transform:translateY(0)scaleX(-1)}67%,78%{transform:translateY(1%)}79%,90%{transform:translateY(0)scaleX(-1)}95%,to{transform:translateY(35%)scaleX(-1)}}@keyframes c-hat{0%{transform:translateY(27%)}5%,14%{transform:translateY(0)rotate(-2deg)}15%,26%{transform:translateY(1%)rotate(2deg)}27%,40%{transform:translateY(0)rotate(-1deg)}45%,50%{transform:translateY(27%)}55%,66%{transform:translateY(-4%)rotate(3deg)}67%,78%{transform:translateY(-3.4%)rotate(-3deg)}79%,90%{transform:translateY(-4%)rotate(2deg)}95%,to{transform:translateY(27%)}}#curtain .btn{transform-box:fill-box;transform-origin:50%;transition:transform .22s cubic-bezier(.3,1.8,.5,1);transform:scale(0)}#curtain .btn.on{transform:scale(1)}#curtain p{color:#33241d;white-space:nowrap;clip-path:polygon(.6% 8%,99.4% 0,100% 94%,0 100%);opacity:0;background:#f6ead2;margin:0;padding:.34em 1em .42em;font:400 clamp(17px,2.5vh,34px)/1.3 Londrina Solid,sans-serif;transition:opacity .3s;position:absolute;bottom:3.6vh;left:50%;transform:translate(-50%)rotate(-.6deg)}#curtain p.on{opacity:1}</style>
+<div class="man">
+<div><svg viewBox="0 0 400 600"><ellipse cx="200" cy="338" rx="66" ry="20" fill="#1d130e"/></svg></div>
+<div class="he"><svg viewBox="0 0 400 600">
+  <defs><linearGradient id="c-n2" x1="0" x2="1"><stop offset="0" stop-color="#7f7363"/><stop offset=".45" stop-color="#b0a28d"/><stop offset="1" stop-color="#8b7e6c"/></linearGradient><linearGradient id="c-k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6a04a"/><stop offset="1" stop-color="#db7722"/></linearGradient></defs>
+  <path d="M168 600L172 240Q172 204 204 204Q234 206 232 240L238 600Z" fill="url(#c-n2)"/>
+  <path d="M160 206Q160 164 206 164Q250 166 250 204Q248 240 208 242Q162 240 160 206Z" fill="#a89a85"/>
+  <path d="M238 196Q288 190 312 212Q316 222 300 226Q262 232 236 224Z" fill="url(#c-k)"/><path d="M240 214Q276 220 308 217" fill="none" stroke="#a4541a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 192Q142 150 200 146Q246 146 256 172Q276 176 284 188Q270 196 246 190Q200 178 146 192Z" fill="#579a80"/><path d="M146 192Q200 176 248 190Q274 196 284 188Q276 178 256 173Q204 160 146 184Z" fill="#457f69"/><circle cx="200" cy="146" r="5" fill="#2f5f4e"/>
+  <circle cx="218" cy="199" r="16.5" fill="#fff8ea"/><circle cx="245" cy="199" r="14.5" fill="#fff8ea"/><circle cx="224" cy="201" r="7" fill="#2b1c16"/><circle cx="250" cy="201" r="6.4" fill="#2b1c16"/><circle cx="226.500" cy="198" r="2" fill="#fff"/><circle cx="252.500" cy="198" r="1.900" fill="#fff"/>
+</svg></div>
+<div class="she"><svg viewBox="0 0 400 600">
+  <defs><linearGradient id="c-n1" x1="0" x2="1"><stop offset="0" stop-color="#c9bca6"/><stop offset=".45" stop-color="#f4ebda"/><stop offset="1" stop-color="#d6cab5"/></linearGradient></defs>
+  <path d="M170 600L174 240Q174 204 204 204Q232 206 230 240L236 600Z" fill="url(#c-n1)"/>
+  <path d="M162 206Q162 166 206 166Q248 168 248 204Q246 238 208 240Q164 238 162 206Z" fill="#efe5d2"/>
+  <path d="M238 198Q286 194 306 214Q308 224 294 227Q260 232 236 224Z" fill="url(#c-k)"/><path d="M240 215Q272 221 302 219" fill="none" stroke="#a4541a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 214Q142 150 204 148Q250 150 254 178Q232 172 214 182Q200 198 206 246Q184 252 168 240Q152 230 150 214Z" fill="#c8452e"/><path d="M206 246Q184 252 168 240Q160 262 172 280L190 262L200 286Q212 266 206 246Z" fill="#a93722"/>
+  <g fill="#f6e6cd"><circle cx="172" cy="184" r="4.600"/><circle cx="196" cy="166" r="4.600"/><circle cx="222" cy="162" r="4.200"/><circle cx="168" cy="214" r="4.600"/><circle cx="190" cy="198" r="4.600"/><circle cx="186" cy="230" r="4.600"/><circle cx="238" cy="168" r="3.600"/></g>
+  <circle cx="220" cy="198" r="15.500" fill="#fffaf0"/><circle cx="245" cy="199" r="13.500" fill="#fffaf0"/><circle cx="226" cy="202" r="6.600" fill="#2b1c16"/><circle cx="250" cy="203" r="6" fill="#2b1c16"/>
+  <path d="M203 197Q206 181 221 181Q235 182 236 195Q220 188 203 197Z" fill="#dccfb8"/><path d="M231 196Q234 185 246 185Q257 187 259 196Q246 191 231 196Z" fill="#dccfb8"/>
+</svg></div>
+<div class="hat"><svg viewBox="0 0 400 600"><path d="M142 152Q140 74 200 72Q260 74 258 152Z" fill="#33241d"/><path d="M158 140Q156 92 190 82Q168 100 172 142Z" fill="#5a4334"/><path d="M141 130Q200 146 259 130L259 152Q200 168 141 152Z" fill="#c8452e"/><path d="M112 156Q108 146 126 146Q200 166 274 146Q292 146 288 156Q270 176 200 177Q130 176 112 156Z" fill="#241812"/></svg></div>
+<div><svg viewBox="0 0 400 600">
+  <defs><linearGradient id="c-c" x1="0" x2="1"><stop offset="0" stop-color="#8a5a2c"/><stop offset=".3" stop-color="#bb8443"/><stop offset=".72" stop-color="#b57d3d"/><stop offset="1" stop-color="#7d5026"/></linearGradient><pattern id="c-t" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(8)"><path d="M0 14L7 0L14 14" fill="none" stroke="#5b3a1b" stroke-opacity=".28" stroke-width="2.400"/></pattern></defs>
+  <path id="c-b" d="M134 336Q200 372 266 336Q330 356 344 420L372 610H28L56 420Q70 356 134 336Z" fill="url(#c-c)"/><path d="M134 336Q200 372 266 336Q330 356 344 420L372 610H28L56 420Q70 356 134 336Z" fill="url(#c-t)"/>
+  <path d="M206 366Q212 480 208 610" fill="none" stroke="#5b3a1b" stroke-width="3.500"/>
+  <path d="M134 336Q128 322 138 318Q160 346 200 362L180 424L112 384Q112 352 134 336Z" fill="#a06f35"/><path d="M266 336Q272 322 262 318Q240 346 200 362L220 424L288 384Q288 352 266 336Z" fill="#a87539"/><path d="M134 336Q128 322 138 318Q160 346 200 362L180 424L112 384Q112 352 134 336ZM266 336Q272 322 262 318Q240 346 200 362L220 424L288 384Q288 352 266 336Z" fill="url(#c-t)"/>
+  <g fill="#6d4520"><circle cx="186" cy="434" r="4"/><circle cx="186" cy="470" r="4"/><circle cx="186" cy="506" r="4"/><circle cx="222" cy="434" r="4"/><circle cx="222" cy="470" r="4"/><circle cx="222" cy="506" r="4"/></g>
+  <g id="c-buttons"><g class="btn"><circle cx="186" cy="434" r="12" fill="#3b2517"/><circle cx="185" cy="432" r="9" fill="#5d3b22"/></g><g class="btn"><circle cx="222" cy="434" r="12" fill="#3b2517"/><circle cx="221" cy="432" r="9" fill="#5d3b22"/></g><g class="btn"><circle cx="186" cy="470" r="12" fill="#3b2517"/><circle cx="185" cy="468" r="9" fill="#5d3b22"/></g><g class="btn"><circle cx="222" cy="470" r="12" fill="#3b2517"/><circle cx="221" cy="468" r="9" fill="#5d3b22"/></g><g class="btn"><circle cx="186" cy="506" r="12" fill="#3b2517"/><circle cx="185" cy="504" r="9" fill="#5d3b22"/></g><g class="btn"><circle cx="222" cy="506" r="12" fill="#3b2517"/><circle cx="221" cy="504" r="9" fill="#5d3b22"/></g></g>
+</svg></div>
+</div><p></p></div>
+<canvas id="view" tabindex="0"></canvas>
+</html>
