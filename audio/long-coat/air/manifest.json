@@ -1,0 +1,134 @@
+{
+  "cues": {
+    "air-september": {
+      "files": [
+        "air-september.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        81.12
+      ]
+    },
+    "air-october": {
+      "files": [
+        "air-october.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        62.12
+      ]
+    },
+    "air-halloween": {
+      "files": [
+        "air-halloween.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        72.12
+      ]
+    },
+    "air-fifth": {
+      "files": [
+        "air-fifth.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        62.12
+      ]
+    },
+    "air-snow": {
+      "files": [
+        "air-snow.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        97.12
+      ]
+    },
+    "air-christmas": {
+      "files": [
+        "air-christmas.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience",
+      "loop": [
+        0.12,
+        88.12
+      ]
+    },
+    "far-door": {
+      "files": [
+        "far-door-1.ogg",
+        "far-door-2.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience"
+    },
+    "far-gate": {
+      "files": [
+        "far-gate-1.ogg",
+        "far-gate-2.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience"
+    },
+    "far-dog": {
+      "files": [
+        "far-dog-1.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience"
+    },
+    "far-rooks": {
+      "files": [
+        "far-rooks-1.ogg",
+        "far-rooks-2.ogg",
+        "far-rooks-3.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience"
+    },
+    "far-clock": {
+      "files": [
+        "far-clock-1.ogg"
+      ],
+      "gain": 1,
+      "bus": "ambience"
+    },
+    "drop-metal": {
+      "files": [
+        "drop-metal-field-01.ogg",
+        "drop-metal-field-02.ogg",
+        "drop-metal-field-03.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.78
+    },
+    "drop-paper": {
+      "files": [
+        "drop-paper-field-01.ogg",
+        "drop-paper-field-02.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.69
+    },
+    "drop-soft": {
+      "files": [
+        "drop-soft-field-01.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.75
+    }
+  },
+  "music": {}
+}

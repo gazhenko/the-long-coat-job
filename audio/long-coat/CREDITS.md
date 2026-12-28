@@ -217,3 +217,24 @@ The two birds use continuous runs from Christoph Moning’s iNaturalist recordin
 | --- | --- | --- | --- |
 | [paving_01c_barefeet_run.wav](https://freesound.org/people/sturmankin/sounds/273102/) | sturmankin | CC0 | `step-cobble` |
 | [wood_01c_barefeet_run.wav](https://freesound.org/people/sturmankin/sounds/273395/) | sturmankin | CC0 | `step-wood`, `step-jetty` |
+
+## Village fields and lanes
+
+Each season is one continuous field recording with a crossfade at the loop. Distant sounds play separately. All the following are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+| Recording | Recordist | Licence | Used in |
+| --- | --- | --- | --- |
+| [Outdoor ambience near a forest with birdsong (Midlands, England)](https://freesound.org/people/zoozio/sounds/727609/) | zoozio | CC0 | `air-september` |
+| [BIRDS IN AUTUMN](https://freesound.org/people/thetiniestofthebadgerpeople/sounds/663494/) | thetiniestofthebadgerpeople | CC0 | `air-october` |
+| [Wind rustling leaves through tree Cardiff](https://freesound.org/people/gsparrysound/sounds/848978/) | gsparrysound | CC0 | `air-halloween` |
+| [Quiet winter woods wind Dec 18 2024](https://freesound.org/people/kvgarlic/sounds/781681/) | kvgarlic | CC0 | `air-fifth` |
+| [Quiet Winter Night with Light Snow & Wind – Altenthann Ambience - 260215_001](https://freesound.org/people/TSP-Talk/sounds/845502/) | TSP-Talk | CC0 | `air-snow` |
+| [Forest, quiet, birdsong, distant roar of trees branches in wind, could pass as a distant river.wav](https://freesound.org/people/Anya_Media/sounds/523386/) | Anya_Media | CC0 | `air-christmas` |
+| [opening door.wav](https://freesound.org/people/Ryujin95/sounds/394893/) | Ryujin95 | CC0 | `far-door` |
+| [gate_1.wav](https://freesound.org/people/jaava73/sounds/54269/) | jaava73 | CC0 | `far-gate` |
+| [bark yelp dog small int.flac](https://freesound.org/people/kyles/sounds/452180/) | kyles | CC0 | `far-dog` |
+| [Nesting Rooks](https://freesound.org/people/mike_stranks/sounds/434847/) | mike_stranks | CC0 | `far-rooks` |
+| [Old Church Bell.wav](https://freesound.org/people/dsp9000/sounds/76405/) | dsp9000 | CC0 | `far-clock` |
+| [Teapot Lid Large 170428_1477.wav](https://freesound.org/people/megashroom/sounds/390340/) | megashroom | CC0 | `drop-metal` |
+| [News Paper, open, fold, crinkle](https://freesound.org/people/JohnsonBrandEditing/sounds/173935/) | JohnsonBrandEditing | CC0 | `drop-paper` |
+| [thump- cloth](https://freesound.org/people/morganveilleux/sounds/389999/) | morganveilleux | CC0 | `drop-soft` |

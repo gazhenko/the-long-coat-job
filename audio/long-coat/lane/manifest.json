@@ -1,0 +1,35 @@
+{
+  "cues": {
+    "lane-clonk": {
+      "files": [
+        "lane-clonk-field-01.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.77
+    },
+    "lane-creak": {
+      "files": [
+        "lane-creak-field-01.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.6
+    },
+    "lane-latch": {
+      "files": [
+        "lane-latch-field-01.ogg"
+      ],
+      "bus": "sfx",
+      "gain": 0.72
+    },
+    "lane-sheep": {
+      "files": [
+        "lane-sheep-field-01.ogg",
+        "lane-sheep-field-02.ogg",
+        "lane-sheep-field-03.ogg"
+      ],
+      "bus": "voice",
+      "gain": 0.61
+    }
+  },
+  "music": {}
+}
